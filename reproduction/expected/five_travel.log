@@ -1,0 +1,6 @@
+pair interval, all-causal coordinate-duration envelope and true measured half-difference 0 ['[0.215068060891951517987764 +/- 4.91e-25]', '[0.215377656182170085230609 +/- 4.03e-25]'] [0.21522273262 +/- 5.86e-12]
+pair interval, all-causal coordinate-duration envelope and true measured half-difference 1 ['[0.206891894203067749913316 +/- 2.21e-25]', '[0.207177899143403010384645 +/- 3.14e-25]'] [0.20703490060 +/- 4.16e-12]
+pair interval, all-causal coordinate-duration envelope and true measured half-difference 2 ['[0.480591365260465863684658 +/- 3.89e-26]', '[0.482086108368662280554418 +/- 4.80e-25]'] [0.48134637309 +/- 4.81e-12]
+pair interval, all-causal coordinate-duration envelope and true measured half-difference 3 ['[0.504990518204976979177445 +/- 1.74e-25]', '[0.506811709136854915414006 +/- 4.83e-25]'] [0.50587528459 +/- 5.41e-12]
+preserving every mean and frequency, adding 0.025 to marked half-duration refutes gaps [1, 2]
+PASS genuine observations retained and an otherwise identical false registration excluded for all compatible causal completions

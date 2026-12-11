@@ -1,0 +1,5 @@
+dwell L, sharp J bracket, maximum fractional enthalpy deficit bracket 5 [0.02095909815005 +/- 4.70e-15] [0.02095938527818 +/- 4.12e-15] [0.02074098274428 +/- 9.05e-16] [0.02074126391705 +/- 1.43e-15] relative bracket [1.369945e-5 +/- 5.86e-13]
+dwell L, sharp J bracket, maximum fractional enthalpy deficit bracket 10 [0.0003580798823011 +/- 2.15e-17] [0.0003580847877987 +/- 3.18e-17] [0.0003580157793516 +/- 2.20e-17] [0.0003580206830930 +/- 2.64e-17] relative bracket [1.369945e-5 +/- 5.86e-13]
+dwell L, sharp J bracket, maximum fractional enthalpy deficit bracket 15 [7.249105011734e-6 +/- 2.62e-19] [7.249204320490e-6 +/- 3.65e-19] [7.249078737035e-6 +/- 4.93e-19] [7.249178045071e-6 +/- 4.88e-19] relative bracket [1.369945e-5 +/- 5.86e-13]
+dwell L, sharp J bracket, maximum fractional enthalpy deficit bracket 20 [1.477906405046e-7 +/- 3.92e-20] [1.477926651551e-7 +/- 3.75e-20] [1.477906295835e-7 +/- 2.47e-20] [1.477926542338e-7 +/- 2.05e-21] relative bracket [1.369945e-5 +/- 5.86e-13]
+PASS finite sharp survival caps, endpoint times straddle the dwell

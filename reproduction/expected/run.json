@@ -1,0 +1,482 @@
+{
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "versions": {
+    "python-flint": "0.9.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "mpmath": "1.3.0"
+  },
+  "profile": "all",
+  "passed": [
+    {
+      "step": "five_emission_pairs",
+      "script": "causal_tags_forward.py",
+      "stdout_sha256": "c743dde11d3c9e0deb3fcca94870655564059683f21fa4cd82ba478a3f653f77"
+    },
+    {
+      "step": "five_with_radii",
+      "script": "causal_tags_inverse.py",
+      "stdout_sha256": "a6cd51e0c74982c97112f06d52052f5bd874323c59fa594e8ef3eda7e90bb49e"
+    },
+    {
+      "step": "five_radii_score",
+      "script": "causal_tags_score.py",
+      "stdout_sha256": "27dc56e60fb63cc018140f056854aad3c7d45b76a2b7d063efc458e0f4aaa66a"
+    },
+    {
+      "step": "five_separate_bounds",
+      "script": "causal_tags_inverse.py",
+      "stdout_sha256": "5444625b1a3340a40125c239d40bdf312cf7c4ee438a99902e508855b4a4bca1"
+    },
+    {
+      "step": "five_separate_score",
+      "script": "causal_tags_score.py",
+      "stdout_sha256": "5b3f0ccd45a4b3595942a18de1c7ab8384bb8d04d4a67a1c6a0a42b4786c2b5e"
+    },
+    {
+      "step": "five_joint",
+      "script": "causal_correlated.py",
+      "stdout_sha256": "3c5e9598969407c106fe47ed2136830e8bdd46801a75c74e03765198b9403ce6"
+    },
+    {
+      "step": "five_joint_score",
+      "script": "causal_tags_score.py",
+      "stdout_sha256": "e8b96e625140d9fce4c0432e63bae16b470a77054bea66631db833bfb2ac2759"
+    },
+    {
+      "step": "five_clock_replay",
+      "script": "five_proper_replay.py",
+      "stdout_sha256": "5c36b708d0dd2b599b29cc77f53d2301fe58baca876b1058690f25172801ad84"
+    },
+    {
+      "step": "five_travel",
+      "script": "causal_flight_check.py",
+      "stdout_sha256": "74b374dfb47823c50ea8c93f57237a7dd17ba6bacded00eeb5b35d88d9af2899"
+    },
+    {
+      "step": "full_receiver",
+      "script": "full_phase_forward.py",
+      "stdout_sha256": "a843aaa3cd4c9a54f64916a9aeb6e66becb71bf1b0ea49d9c08b2ab701f6f86c"
+    },
+    {
+      "step": "full_receiver_inverse",
+      "script": "full_phase_inverse.py",
+      "stdout_sha256": "89c7941f0a1c6b1bb905fd66efb4e0a5aaf03a21363b9c5384a69342b3551346"
+    },
+    {
+      "step": "full_receiver_score",
+      "script": "full_phase_inverse.py",
+      "stdout_sha256": "d345f2d307c427cad26d72e525b8cb1a722de7dc448792362f901678c0bd3c3f"
+    },
+    {
+      "step": "bounded_drift",
+      "script": "line_drift_budget.py",
+      "stdout_sha256": "942c620cf5a8498ed43a985c7c52bacf6b974677c34dc6855628e9d75489cc52"
+    },
+    {
+      "step": "phase_material",
+      "script": "phase_mixture.py",
+      "stdout_sha256": "eeadf9808011040fbaf1e70e20da0725de93f518d2379c8621f5288ebeee2533"
+    },
+    {
+      "step": "spectral_breaks",
+      "script": "spectral_jumps.py",
+      "stdout_sha256": "fcb48072c1c6cb3a77bf87ded5905b6f5b1e5603e4828b286607f308f235546a"
+    },
+    {
+      "step": "smooth_piece_guard",
+      "script": "curvature_guard.py",
+      "stdout_sha256": "13b533fb826edda89d8ee8cd0f36d93451b0f7dc122558ebe186a9aa7d115abd"
+    },
+    {
+      "step": "crop_features",
+      "script": "curvature_pairing.py",
+      "stdout_sha256": "6617a013f3a5872673b1f300f12c7eb2b29740c34de2eabc7d528098bb90e85f"
+    },
+    {
+      "step": "crop_feature_score",
+      "script": "curvature_pairing.py",
+      "stdout_sha256": "e7c9f16c799da7dab9ab6d957ed115975c0f2ff4d0dd64d0af9d5311959a6bc4"
+    },
+    {
+      "step": "crop_certified",
+      "script": "certified_registration.py",
+      "stdout_sha256": "7e454dc9488227aaf9ea83e48ce50cf9a0ed0290fbc9c3a7b9ce4b216c42928c"
+    },
+    {
+      "step": "crop_certified_score",
+      "script": "certified_registration.py",
+      "stdout_sha256": "fcdad9342e2aca682435884aa518a38dfaf054f2fbc1f3d49f477e5dde6ba055"
+    },
+    {
+      "step": "crop_global",
+      "script": "full_center_scan.py",
+      "stdout_sha256": "a0af64a70893384dd793d0e1df57b62a0fe982b26511107a09eedff397003c31"
+    },
+    {
+      "step": "crop_global_score",
+      "script": "full_center_scan.py",
+      "stdout_sha256": "86b7251f62baaf48aae86a31229120f7919ebb5a700c0198721ede5585e44f07"
+    },
+    {
+      "step": "variable_geometry_known_radius",
+      "script": "variable_geometry_alias.py",
+      "stdout_sha256": "0073734e91282a055b3bb4da183430b5db25ca11c2b2b893be91ab295dd59d29"
+    },
+    {
+      "step": "variable_geometry_known_mass",
+      "script": "variable_geometry_alias.py",
+      "stdout_sha256": "d42876f4bc3a0c2d9183fe129686edb47bf47c7a466e328b6a9484c6adc48086"
+    },
+    {
+      "step": "smooth_switch",
+      "script": "smooth_corner.py",
+      "stdout_sha256": "189987611f46035de078db5e2fe99554d5104ea43d573d0f1187915dbeaa2dc8"
+    },
+    {
+      "step": "six_emission_pairs",
+      "script": "causal_tags_forward.py",
+      "stdout_sha256": "0f301223619c324d05224a7d87d8c697af36758e89319bb47f1071f6b702d364"
+    },
+    {
+      "step": "six_gap",
+      "script": "six_tag_gap.py",
+      "stdout_sha256": "1ec580981f2d621034d4adcac4259f1ec445cb0267a22f66fcd9d12334613db9"
+    },
+    {
+      "step": "six_gap_score",
+      "script": "six_tag_gap.py",
+      "stdout_sha256": "cf18fd43fb3a4ea5807550871f8b8edcc82d5924c38149b3cf707cf213ff80d8"
+    },
+    {
+      "step": "near_saturated_001",
+      "script": "causal_tags_forward.py",
+      "stdout_sha256": "07e7b537e876a69ec0b5ce2d85251b6a5664b221aaba310261e1587b4c8522eb"
+    },
+    {
+      "step": "near_inverse_001",
+      "script": "near_saturation_cover.py",
+      "stdout_sha256": "90a38d75627ff9fbc650a747cdee69f3e66bc9b226e4e4da95f9c5776aec941d"
+    },
+    {
+      "step": "near_alias_001",
+      "script": "near_saturation_cover.py",
+      "stdout_sha256": "e6787dc4b7b1afe4cd08eac8339625ee02cf037755fca467935ed5c2f93887f5"
+    },
+    {
+      "step": "near_saturated_01",
+      "script": "causal_tags_forward.py",
+      "stdout_sha256": "edcbe71996bc9589e60bd58e1df7b32cf5e6aad81be4a140f87708dc1e27cf03"
+    },
+    {
+      "step": "near_inverse_01",
+      "script": "near_saturation_cover.py",
+      "stdout_sha256": "e5643ed6a14354de06ad9ced525cd83b16b5668b3f48f7520cd48aa83c06548a"
+    },
+    {
+      "step": "near_alias_01",
+      "script": "near_saturation_cover.py",
+      "stdout_sha256": "93f2e7825769cc3f1a3d4056c35981c6baf936d256de558fbf3b52902cf415a0"
+    },
+    {
+      "step": "near_saturated_05",
+      "script": "causal_tags_forward.py",
+      "stdout_sha256": "0305e87a2039826ea54513fcd590fcfacc5c3069ad5e43d017e6dc769e331ac7"
+    },
+    {
+      "step": "near_inverse_05",
+      "script": "near_saturation_cover.py",
+      "stdout_sha256": "db65daec305ae9477103e7f275195160b882ab1642972a0941f54a5f77b1c3d3"
+    },
+    {
+      "step": "near_alias_05",
+      "script": "near_saturation_cover.py",
+      "stdout_sha256": "d3fca0ea022386b32bb386b6f78ba6c4c3e25d52a114fad3b603bdbb47d329c4"
+    },
+    {
+      "step": "constant_spectrum",
+      "script": "relative_reflection_forward.py",
+      "stdout_sha256": "fc941ca1c793b7199389f8230c5f40473ed7f117ffeaf894d50497f90f2f3806"
+    },
+    {
+      "step": "constant_inverse",
+      "script": "relative_reflection_inverse.py",
+      "stdout_sha256": "22e84b3b16f93e3f58dc96fec81bd26bf0ce6b871d2da51c14b0685f79dcc935"
+    },
+    {
+      "step": "constant_score",
+      "script": "relative_reflection_score.py",
+      "stdout_sha256": "d07ee53101dc2f8ceeb2783ad9bf9fdd901a1d249aa2f1f8f8b48b861316eb7a"
+    },
+    {
+      "step": "strip_constant",
+      "script": "relative_reflection_unmark.py",
+      "stdout_sha256": "b2c2181b3c648353cea86bc8db5b1654472f0bf8866ebb1b6c906c671c865953"
+    },
+    {
+      "step": "unmarked_constant",
+      "script": "relative_reflection_scan.py",
+      "stdout_sha256": "5cb002edda2138434e98222c6c0632998745750ffab4236ab1f1ecc8673e5720"
+    },
+    {
+      "step": "variable_spectrum",
+      "script": "reversible_line_forward.py",
+      "stdout_sha256": "8a0118441d7d1f6c5dda0baa5206fdc4eb00855352dffa9e5f2ef7ddce7d1820"
+    },
+    {
+      "step": "variable_inverse",
+      "script": "reversible_line_inverse.py",
+      "stdout_sha256": "198e2c918786abc0db5d7a66e5c5fd20a4ce877dcd577fa017b36aebe9b5fc69"
+    },
+    {
+      "step": "variable_score",
+      "script": "reversible_line_score.py",
+      "stdout_sha256": "1d003f5f2836cc8ae4da382371f98026804438222cbad16b036012be88136a08"
+    },
+    {
+      "step": "unmarked_variable",
+      "script": "reversible_public_input.py",
+      "stdout_sha256": "1f4d91a2a11648d83616202cb9a550e7bbb8bab58f99af23d9f9c863094f7162"
+    },
+    {
+      "step": "timing_only",
+      "script": "reversible_clock_inverse.py",
+      "stdout_sha256": "c2cb086a685aa60e51aa54152a444b4a9f88f702f6d7543da085f2b9b9b37755"
+    },
+    {
+      "step": "timing_score",
+      "script": "reversible_line_score.py",
+      "stdout_sha256": "069c78467ac5a46c839dda7a4466fdc086676775a2edcd730712cfbf578de94b"
+    },
+    {
+      "step": "finite_receivers",
+      "script": "finite_receiver_forward.py",
+      "stdout_sha256": "27c5a01ede493580e3653d3196dd88e8ccd0ab3265cab0dc85fbdb0a879dbd44"
+    },
+    {
+      "step": "finite_near",
+      "script": "finite_receiver_inverse.py",
+      "stdout_sha256": "56490e0c32a3b91da652c01ac124fcc2d0ab48883d324656c1171ca9cabb4881"
+    },
+    {
+      "step": "finite_score_near",
+      "script": "reversible_line_score.py",
+      "stdout_sha256": "f53480a33c7b18dd6a65fa8a6c6681913f5173b553baaae0d8fdb69275125f26"
+    },
+    {
+      "step": "finite_far",
+      "script": "finite_receiver_inverse.py",
+      "stdout_sha256": "2b57fcc925d1f0b5724795dd42064758232d08cd2ac36b92c94c604dcdab9892"
+    },
+    {
+      "step": "finite_score_far",
+      "script": "reversible_line_score.py",
+      "stdout_sha256": "5ca98f2324fcf36574eb21df60c86127995cb7596c10dcc92d333fab84ea2583"
+    },
+    {
+      "step": "hysteresis",
+      "script": "hysteresis_alias.py",
+      "stdout_sha256": "845675eef6b129f5df3c757e83d8027a2878c525c12d47cad1bd9e249ac12ce4"
+    },
+    {
+      "step": "directions",
+      "script": "view_pairs_forward.py",
+      "stdout_sha256": "446adc0d23304f94e58d6b6acec9c712ef6fa11e7616b84dfc2248fe9814da69"
+    },
+    {
+      "step": "view_oblique",
+      "script": "view_pairs_inverse.py",
+      "stdout_sha256": "56254f5265174a4ea04518a0c610ab7a85591bde93802699dd13b735c8f78890"
+    },
+    {
+      "step": "view_score_oblique",
+      "script": "view_pairs_score.py",
+      "stdout_sha256": "316f5228aa7ee0dd8f5951890ab6fd6c537394da7d995588b0005f37a51e35b3"
+    },
+    {
+      "step": "view_narrow",
+      "script": "view_pairs_inverse.py",
+      "stdout_sha256": "df8fe8300db63387b4c886859bb230a299afdd59a9611676d6744da5c4d94b3b"
+    },
+    {
+      "step": "view_score_narrow",
+      "script": "view_pairs_score.py",
+      "stdout_sha256": "8fce2dcbf39d11a3dd7fb66b91ae824db3c0372dc4d1ef98d7881bbd2c132cd0"
+    },
+    {
+      "step": "five_pulse",
+      "script": "turn_samples_forward.py",
+      "stdout_sha256": "4280739d765412c155340b738428affc55706eda40ceb59f7ffef05a6e830d5d"
+    },
+    {
+      "step": "turn_stiffness",
+      "script": "turn_samples_inverse.py",
+      "stdout_sha256": "f9bafac494a9f81292344754885fb330ddf4ab0d78256f263e5927337028ab42"
+    },
+    {
+      "step": "turn_stiffness_score",
+      "script": "turn_samples_score.py",
+      "stdout_sha256": "84cf14cb5a265a1eafd301585016d1a1d304023eaa7ec9766882363bba207c29"
+    },
+    {
+      "step": "source",
+      "script": "exact_preparation.py",
+      "stdout_sha256": "50937bd858cef4bf9ef56cd5f6a4bf3d5f5114314f1c24a15ef18f489ef66c60"
+    },
+    {
+      "step": "late",
+      "script": "critical_survival.py",
+      "stdout_sha256": "13532e5aa5c10eb7d9194959870dc22ba628b17c6d76b99c30885ca3e375d704"
+    },
+    {
+      "step": "coefficient",
+      "script": "survival_constant.py",
+      "stdout_sha256": "09391dd85bddc00be1e6ae84ae66d5b72f59ea4bee49838cc522d10fbf00947f"
+    },
+    {
+      "step": "early",
+      "script": "early_arrival.py",
+      "stdout_sha256": "4d4c0af97b4cbe005ffa76c686370af8de5eba04b45ed57f7dd6615e7fd9ad38"
+    },
+    {
+      "step": "caps",
+      "script": "survival_finite.py",
+      "stdout_sha256": "edda30dea6a946a9afcb9586a1e6f7c85cd3f41e0352f71a35912961d51ce914"
+    },
+    {
+      "step": "arrival",
+      "script": "arrival_lower.py",
+      "stdout_sha256": "c6a8970d6c461526953cb0235596d989abc50ecb23ea62f587782f6ae5e05d92"
+    },
+    {
+      "step": "independent_quadrature",
+      "script": "survival_replay.py",
+      "stdout_sha256": "c3655909383889bd66bc5a2a88c444e0e800d673deccda3bac992ecef9a3c4c7"
+    },
+    {
+      "step": "impact",
+      "script": "survival_uncertain.py",
+      "stdout_sha256": "15eed662ef0969fcce75172bcce7618682b4814582a7125def8cf77d4c1583d8"
+    },
+    {
+      "step": "robust",
+      "script": "robust_survival.py",
+      "stdout_sha256": "12a19c8c8b0729b5ef62e076879503b81ce84a9d2565ebf759757a89da3505da"
+    },
+    {
+      "step": "remote",
+      "script": "external_clock.py",
+      "stdout_sha256": "20a50550a7017f92ace276e80fb7971e98f883e8c68a9ce9b1ee4387054de1f8"
+    },
+    {
+      "step": "remote_uncertain",
+      "script": "remote_source_clock.py",
+      "stdout_sha256": "274ef8ee318d42e9bb78b6be48ecf578848840b94d1a6af3f778d5f78386429a"
+    },
+    {
+      "step": "smooth_control",
+      "script": "smooth_dwell.py",
+      "stdout_sha256": "7f76d5a603a330118c8d03fb40b6aa8d0f28417d4224c82fbc8a017900ee853d"
+    },
+    {
+      "step": "signals",
+      "script": "line_signal_forward.py",
+      "stdout_sha256": "8e95832eab184809a28a0771817fdab950963ac49a233cb3ef5f979a0c0a118d"
+    },
+    {
+      "step": "inverse",
+      "script": "line_signal_inverse.py",
+      "stdout_sha256": "83c4dcd828bf2ef705de4a16ab3f57afea989ad82b0df9434e3398debbac7460"
+    },
+    {
+      "step": "signals_score",
+      "script": "line_signal_score.py",
+      "stdout_sha256": "ce2da825153c93767e7d90548ef51d2297f87bd0a1b4f6445de8bce65a0a771d"
+    },
+    {
+      "step": "rigorous_signal",
+      "script": "line_cert_forward.py",
+      "stdout_sha256": "da620e02f9f2974ff55d288dea349bd5ff6112e256eab2872f6b6bf6676ee780"
+    },
+    {
+      "step": "finite_inverse",
+      "script": "line_cert_inverse.py",
+      "stdout_sha256": "57537b5b8bff3556f3a6812ff29dec862cc2a7be49bb316cfa94a217144fb548"
+    },
+    {
+      "step": "finite_score",
+      "script": "line_cert_score.py",
+      "stdout_sha256": "66eda2aa77ea829d0ee6a582678f19a8756b70d3147d28423bd5c96047023922"
+    },
+    {
+      "step": "pressure_modulus",
+      "script": "spectral_bump.py",
+      "stdout_sha256": "704544712041f0ab095f86a387f2c9da3e101dc97733405c89243dd75a65f746"
+    },
+    {
+      "step": "scale_alias",
+      "script": "line_scale_alias.py",
+      "stdout_sha256": "212d3acd29f42f62499fb800bee546706e9ad5215e804d3b847ea603c127e64f"
+    },
+    {
+      "step": "pressure_alias",
+      "script": "reflected_pressure_alias.py",
+      "stdout_sha256": "822f1e4a2aad42660d1be9764c20a4b09d72a1284ece3b56242824b0c7f9a84f"
+    },
+    {
+      "step": "two_tag_data",
+      "script": "sector_observations.py",
+      "stdout_sha256": "af5322642483c56d1b174006e073a0eb86e6f99baa8a005f7f4ab60f0ca7f9b7"
+    },
+    {
+      "step": "two_tag_classes",
+      "script": "sector_inverse.py",
+      "stdout_sha256": "ea96822042490752f7aaed9553be99c52ef3648365fef3a392dd7db6090972de"
+    },
+    {
+      "step": "decline_bi99",
+      "script": "two_tag_decline.py",
+      "stdout_sha256": "0e78b60a6e5a0ac3cf7ae2db5bbe85e63615c9edc3cd79f21462e3a6e4464b51"
+    },
+    {
+      "step": "source_error_bi99",
+      "script": "decline_uncertainty.py",
+      "stdout_sha256": "5f04e912f2f22fad5b5817886de8238d70ed858e4f5950721f6a55d0cd6fbf67"
+    },
+    {
+      "step": "decline_bi90",
+      "script": "two_tag_decline.py",
+      "stdout_sha256": "35ccd3813c5dd8c78857a54d88136a6f0267885b4dc5ef6fae3fffff7323cee1"
+    },
+    {
+      "step": "source_error_bi90",
+      "script": "decline_uncertainty.py",
+      "stdout_sha256": "8a495105053d3d0260cceb0bdac1823e5cd1919e77e72a4a50fcf0b35b00dc0d"
+    },
+    {
+      "step": "sparse_data",
+      "script": "tag_pressure_forward.py",
+      "stdout_sha256": "a71ae85738a573e392ab26918291222b8578e90cf14dc537e2467eb6a20e3edc"
+    },
+    {
+      "step": "sparse_pressure",
+      "script": "tag_pressure_chain.py",
+      "stdout_sha256": "0db7a1561ec16a55d12bb4fd02b250c0c9f1e7b1d91d5288312381c89d58eae8"
+    },
+    {
+      "step": "sparse_score",
+      "script": "tag_pressure_score.py",
+      "stdout_sha256": "8f74c1c3ca2581fe2ac4317cecd1d7ba3f3c501d8f8b6432f068fabb7e0a322b"
+    },
+    {
+      "step": "sparse_noise",
+      "script": "tag_pressure_noise.py",
+      "stdout_sha256": "46410e0aeb27a3b4242911202284cc93f8616a2c40d1028110d858261af40993"
+    },
+    {
+      "step": "sparse_dual",
+      "script": "tag_pressure_cones.py",
+      "stdout_sha256": "99c0ba81c3c70970e19d985443ddeb6e4d8e32cb073bc4348b50ee0eb57bc6df"
+    }
+  ]
+}

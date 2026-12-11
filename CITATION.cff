@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these synthetic data or calculations."
+title: "Radial shell-law reproduction pipeline"
+type: software
+authors:
+  - family-names: Bibb
+    given-names: Ronald
+    orcid: "https://orcid.org/0009-0004-1153-2464"
+repository-code: "https://github.com/RonBibb/radial-shell-law-pipeline"
+preferred-citation:
+  type: unpublished
+  title: "Inferring the equation of state of a bouncing shell from its emitted light"
+  authors:
+    - family-names: Bibb
+      given-names: Ronald
+      orcid: "https://orcid.org/0009-0004-1153-2464"
+  doi: "10.5281/zenodo.25082239"

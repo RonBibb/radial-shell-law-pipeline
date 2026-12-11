@@ -1,0 +1,3 @@
+direct proper-time turn radius, proper time and receiver time [0.7136152577280005 +/- 3.55e-18] [2.503142821691555 +/- 1.58e-16] [4.832598289349608 +/- 6.04e-17]
+steps and maximum full-record optical frequency error, timestamp-difference error 3225 [4.07553763208e-14 +/- 1.26e-27] [5.23004458426e-14 +/- 2.82e-26]
+PASS independent proper-time dynamical integration agrees at all ten tagged emissions within the declared errors

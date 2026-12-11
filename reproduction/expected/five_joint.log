@@ -1,0 +1,5 @@
+nominal relative gap, full m width and two pressure widths, cells [0.291116 +/- 2.10e-7] 4.0109507049024273e-08 [1.7048178087009092e-06, 6.225627879885565e-07] 239
+e10 relative gap, full m width and two pressure widths, cells [0.29112 +/- 5.44e-6] 1.933826421662843e-06 [8.621960319032951e-05, 3.148627757809663e-05] 437
+e8 relative gap, full m width and two pressure widths, cells [0.291 +/- 6.98e-4] 0.00018983620657309075 [0.008460741228191182, 0.003077357694564853] 1677
+e7 relative gap, full m width and two pressure widths, cells [0.29 +/- 7.08e-3] 0.0019363247502042213 [0.030819607607554644, 0.022776844940381125] 2087
+PASS joint common-scale optical inversion, no mass, radius or launch stress exposed to search

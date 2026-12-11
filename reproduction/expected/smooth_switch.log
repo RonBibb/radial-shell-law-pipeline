@@ -1,0 +1,4 @@
+width, scaled pressure discrepancy at unsampled transition, 4pi density loss, greatest time and spectral changes .012 [0.000491355257369 +/- 3.95e-16] [3.94682829654e-6 +/- 4.28e-18] [0.0003039786753 +/- 4.05e-16] [0.0001742840961 +/- 1.44e-14]
+width, scaled pressure discrepancy at unsampled transition, 4pi density loss, greatest time and spectral changes .006 [0.000246164353696 +/- 1.26e-16] [9.86643132819e-7 +/- 2.06e-20] [7.610162992e-5 +/- 1.55e-15] [4.357586369e-5 +/- 4.20e-15]
+width, scaled pressure discrepancy at unsampled transition, 4pi density loss, greatest time and spectral changes .003 [0.000123204676750 +/- 3.77e-16] [2.46656787258e-7 +/- 7.20e-20] [1.903216057e-5 +/- 4.16e-15] [1.089426866e-5 +/- 2.62e-15]
+PASS continuum of rounded central switches. Six-tag spectral and time errors scale quadratically while hidden pressure error is linear.

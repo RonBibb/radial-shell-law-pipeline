@@ -1,0 +1,5 @@
+mode, subcells, minimum/maximum inward sound-speed derivative, pressure ratio cover and log carrier fractional drift upper known_b 1724 [0.00219707005 +/- 2.75e-12] [6.79189227 +/- 2.24e-9] [0.02244433 +/- 3.25e-10] [0.5326206 +/- 1.54e-8] [0.00254749556 +/- 4.87e-12]
+true R, alternative R/c/carrier [0.720000 +/- 1e-11] [0.718719664792 +/- 2.30e-13] [0.998119669269 +/- 2.77e-13] [1.36654805775 +/- 2.88e-12]
+true R, alternative R/c/carrier [0.860000 +/- 3e-11] [0.859399204280 +/- 3.48e-13] [0.00177399146188 +/- 1.47e-15] [1.36686766403 +/- 2.35e-12]
+true R, alternative R/c/carrier [0.940000 +/- 3e-11] [0.939752635450 +/- 3.38e-13] [0.995042437560 +/- 1.60e-13] [1.36709967542 +/- 3.55e-12]
+PASS strictly causal pressure and nonconstant reversible carrier reproduce an exactly identical full trace for every 0<lambda<=.001

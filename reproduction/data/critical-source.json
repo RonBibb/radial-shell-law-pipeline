@@ -1,0 +1,6 @@
+{
+  "s_base": "[0.469837512257535039294218787268148144650983005 +/- 1e-42]",
+  "x_denominator": 1,
+  "rows": [],
+  "preparation": "Exact xi=1 stiff-critical sum lies in s_base. No empirical observations."
+}
