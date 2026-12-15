@@ -9,9 +9,9 @@ authors:
 repository-code: "https://github.com/RonBibb/radial-shell-law-pipeline"
 preferred-citation:
   type: unpublished
-  title: "Inferring the equation of state of a bouncing shell from its emitted light"
+  title: "Mass bounds and equation-of-state recovery from the light of a bouncing shell"
   authors:
     - family-names: Bibb
       given-names: Ronald
       orcid: "https://orcid.org/0009-0004-1153-2464"
-  doi: "10.5281/zenodo.25082239"
+  doi: "10.5281/zenodo.25247268"

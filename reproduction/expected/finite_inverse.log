@@ -1,0 +1,5 @@
+regular observation tube, max |g_UU|, short launch bound, lapse branch dust guards [2.7246159 +/- 1.02e-8] [0.55282497 +/- 3.58e-9] ['[0.3674419 +/- 4.10e-8]', '[0.6350477 +/- 2.99e-8]', '[0.1708050 +/- 2.43e-8]']
+stride, samples, M, gap, terminal R 4pi_sigma 4pi_p, admissible mean dp/dsigma 4 513 [0.270 +/- 8.92e-4] [0.070 +/- 4.51e-4] [0.925 +/- 8.87e-4] [0.113 +/- 8.64e-4] [0.01 +/- 5.56e-3] ['[0.5604223022237420082092 +/- 2.86e-23]', '[0.7453691521659493446350 +/- 9.77e-24]']
+stride, samples, M, gap, terminal R 4pi_sigma 4pi_p, admissible mean dp/dsigma 2 1025 [0.270 +/- 4.78e-4] [0.0703 +/- 8.12e-5] [0.925 +/- 5.06e-4] [0.113 +/- 4.78e-4] [0.01 +/- 5.04e-3] ['[0.6023419061675667762756 +/- 3.48e-23]', '[0.6986465575173497200012 +/- 2.08e-23]']
+stride, samples, M, gap, terminal R 4pi_sigma 4pi_p, admissible mean dp/dsigma 1 2049 [0.270 +/- 3.00e-4] [0.0703 +/- 5.13e-5] [0.925 +/- 3.46e-4] [0.113 +/- 3.14e-4] [0.014 +/- 7.89e-4] ['[0.6219049124047160148621 +/- 3.95e-23]', '[0.6782425874844193458557 +/- 1.29e-23]']
+PASS finite inverse bands from frequency bins and prior class, with no truth inputs

@@ -1,0 +1,2 @@
+receiver-only candidate features, estimated common turn and normalized curvature contrasts [{'sign': 1, 'centers': [1.5293527609403776, 6.449698868418013], 'turn': 4.348334088848638, 'jumps': [0.4333468860030249, 0.433932898860246]}, {'sign': -1, 'centers': [1.0114938553460797, 6.776496792710259], 'turn': 4.348459833490349, 'jumps': [-0.43160074401425164, -0.4338773439148986]}]
+PASS finite diagnostic obtained from an unequal crop without a turn, radius, source law or same-radius endpoint labels

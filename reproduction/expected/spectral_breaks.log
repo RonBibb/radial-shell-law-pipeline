@@ -1,0 +1,10 @@
+.84 fixed normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[0.433702559726 +/- 3.93e-13]', '[0.433702559726 +/- 3.93e-13]', '[0.433702559726 +/- 3.93e-13]', '[+/- 3.47e-44]']
+.84 variable normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[0.543440655356 +/- 3.50e-13]', '[0.543440655356 +/- 3.50e-13]', '[0.543440655356 +/- 3.50e-13]', '[+/- 4.65e-44]']
+.84 curved normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[0.521820975689 +/- 2.42e-15]', '[0.565060335022 +/- 3.03e-13]', '[0.543440655356 +/- 3.50e-13]', '[0.0216196796667 +/- 4.74e-14]']
+.88 fixed normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[-0.431329417753 +/- 3.97e-13]', '[-0.431329417753 +/- 3.97e-13]', '[-0.431329417753 +/- 3.97e-13]', '[+/- 2.96e-44]']
+.88 variable normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[-0.594257149703 +/- 2.75e-13]', '[-0.594257149703 +/- 2.75e-13]', '[-0.594257149703 +/- 2.75e-13]', '[+/- 4.40e-44]']
+.88 curved normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[-0.621559783587 +/- 2.13e-13]', '[-0.566954515819 +/- 3.38e-13]', '[-0.594257149703 +/- 2.75e-13]', '[0.0273026338841 +/- 3.72e-14]']
+.92 fixed normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[+/- 1.74e-44]', '[+/- 9.66e-45]', '[+/- 1.36e-44]', '[+/- 1.36e-44]']
+.92 variable normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[+/- 2.91e-44]', '[+/- 1.68e-44]', '[+/- 2.30e-44]', '[+/- 2.30e-44]']
+.92 curved normalized inward/outward curvature jumps, mechanical even & emitter odd terms ['[-0.0333906495837 +/- 3.02e-14]', '[0.0333906495837 +/- 3.02e-14]', '[+/- 2.31e-44]', '[0.0333906495837 +/- 3.02e-14]']
+PASS both matter jumps and a purely intrinsic carrier curvature feature; independent geodesic time-jet comparison

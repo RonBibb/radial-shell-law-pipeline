@@ -1,0 +1,4 @@
+k, physical delta eta, reconstructed M,m 1.0002 [0.1700097595774 +/- 3.29e-14] [1.001710612106 +/- 4.07e-13] [0.2700097595774 +/- 3.29e-14] [0.1997123592671 +/- 2.09e-14]
+entire shallow segment, min and max sound speed squared, dust lead [0.64990867 +/- 2.21e-9] [0.65038536 +/- 4.04e-10] [0.23774156 +/- 1.75e-9]
+reference endpoint R, alternative endpoint R at same receiver time, terminal sound speed squared [0.880000000 +/- 3e-14] [0.8800663942202 +/- 4.67e-14] [0.64990867178 +/- 3.17e-12]
+PASS distinct causal bulk and material, identical measured line with reciprocal rest calibration

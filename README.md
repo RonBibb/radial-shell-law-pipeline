@@ -1,7 +1,7 @@
-# Inferring the equation of state of a bouncing shell from its emitted light
+# Mass bounds and equation-of-state recovery from the light of a bouncing shell
 
-This repository contains the synthetic observations, forward models and inverse calculations accompanying Ronald Bibb’s radial thin-shell preprint. The main result concerns an ordinary spherical shell emitting a stable radial spectral line on the inward and outward legs of a bounce. The comparison uses material causality to constrain the hidden interior mass and effective pressure law.
+This repository contains the synthetic observations, forward models, inverse calculations and validation records accompanying Ronald Bibb’s radial thin-shell paper. The paper asks what a direct spectral line measured on both legs of a bounce can determine about the enclosed mass and the effective surface equation of state.
 
-The [reproduction guide](reproduction/README.md) describes the Python environment, run profiles, data contracts and expected results. The numerical supplement includes a 94-stage full-profile replay and a separately checked smooth-material example. The [SHA-256 manifest](reproduction/SHA256SUMS) covers the distributed scientific files.
+The [reproduction guide](reproduction/README.md) gives the environment and run profiles. The [claim-to-evidence map](reproduction/CLAIM-MAP.md) locates the calculations, archived outputs and acceptance criteria, including the whole-band mass-bracket certificate. The [SHA-256 manifest](reproduction/SHA256SUMS) covers the scientific files.
 
-The preprint DOI **10.5281/zenodo.25082239** has been reserved for a Zenodo draft.
+The version-specific DOI for the revised paper, supplement and numerical package is **10.5281/zenodo.25247268**, reserved for the Zenodo version 2 draft. The [December 11 preprint](https://doi.org/10.5281/zenodo.25082239) carries the original package.

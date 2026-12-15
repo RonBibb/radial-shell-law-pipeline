@@ -1,0 +1,17 @@
+case, number of sampled frequencies, inferred m,M A 65 0.19748587807352497 0.26803158924491216
+case, number of sampled frequencies, inferred m,M A 257 0.19744983653874398 0.26800067613269757
+case, number of sampled frequencies, inferred m,M A 1025 0.19744906154335357 0.268000011412962
+case, number of sampled frequencies, inferred m,M A 2049 0.1974490499216375 0.2680000014449233
+case, number of sampled frequencies, inferred m,M B 65 0.20008088272260824 0.2703382510543392
+case, number of sampled frequencies, inferred m,M B 257 0.20003722009316546 0.2703008475926283
+case, number of sampled frequencies, inferred m,M B 1025 0.20003624750456073 0.27030001442749135
+case, number of sampled frequencies, inferred m,M B 2049 0.20003623279817065 0.270300001829306
+case, number of sampled frequencies, inferred m,M C 65 0.1986157169618155 0.26902282880170536
+case, number of sampled frequencies, inferred m,M C 257 0.1985896374457361 0.26900046774843167
+case, number of sampled frequencies, inferred m,M C 1025 0.1985891010278743 0.2690000078139625
+case, number of sampled frequencies, inferred m,M C 2049 0.1985890930665837 0.2690000009878066
+case, number of sampled frequencies, inferred m,M D 65 0.20059140425320737 0.27080706028460844
+case, number of sampled frequencies, inferred m,M D 257 0.2005833095256123 0.2708001292254094
+case, number of sampled frequencies, inferred m,M D 1025 0.20058316105832796 0.27080000210123817
+case, number of sampled frequencies, inferred m,M D 2049 0.20058315891286307 0.2708000002641975
+PASS inverse wrote reconstructions without truth arrays

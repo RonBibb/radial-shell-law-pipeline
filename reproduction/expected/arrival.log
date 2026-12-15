@@ -1,0 +1,5 @@
+T, bounding j_lo j_hi, bounding earliest times T(hi) T(lo) 5 [0.0002408915790489 +/- 4.71e-17] [0.0002408977676230 +/- 1.61e-17] [4.9999898 +/- 3.18e-8] [5.0000033 +/- 3.46e-8]
+T, bounding j_lo j_hi, bounding earliest times T(hi) T(lo) 10 [1.547902173490e-8 +/- 3.78e-21] [1.547941939543e-8 +/- 2.98e-22] [9.9999968 +/- 2.04e-8] [10.0000101 +/- 6.26e-8]
+T, bounding j_lo j_hi, bounding earliest times T(hi) T(lo) 15 [9.583189039943e-13 +/- 4.49e-26] [9.583435234835e-13 +/- 3.61e-26] [14.9999889 +/- 4.66e-8] [15.0000021 +/- 4.14e-8]
+T, bounding j_lo j_hi, bounding earliest times T(hi) T(lo) 20 [5.931049645400e-17 +/- 3.00e-30] [5.931202015776e-17 +/- 2.03e-30] [19.9999950 +/- 3.26e-8] [20.0000083 +/- 4.40e-8]
+PASS sharp lower edge for finite measured arrival; stable launch by closure

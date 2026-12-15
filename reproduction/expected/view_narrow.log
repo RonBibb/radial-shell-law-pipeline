@@ -1,0 +1,4 @@
+angle and line errors, exterior mass, radii, interior mass and area mean of 4pi pressure: 0 0 ['[0.2680 +/- 5.80e-5]', '[0.721 +/- 4.73e-4]', '[0.954 +/- 4.44e-4]', '[0.197 +/- 5.53e-4]', '[0.057 +/- 7.25e-4]'] relative M width 0.0004326931441350216
+angle and line errors, exterior mass, radii, interior mass and area mean of 4pi pressure: .0001 0 ['[0.27 +/- 3.58e-3]', '[0.72 +/- 5.96e-3]', '[1e+0 +/- 0.0525]', '[0.20 +/- 5.29e-3]', '[+/- 0.0686]'] relative M width 0.01181404317287178
+angle and line errors, exterior mass, radii, interior mass and area mean of 4pi pressure: 0 1e-6 ['[0.27 +/- 7.76e-3]', '[0.7 +/- 0.0399]', '[1e+0 +/- 0.0686]', '[0.2 +/- 0.0131]', '[+/- 0.111]'] relative M width 0.04377354728381716
+PASS inversion of two tag pairs from two directions, with separate density anchor downstream

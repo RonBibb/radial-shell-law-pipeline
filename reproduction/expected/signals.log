@@ -1,0 +1,5 @@
+trial, action, arrival retarded span, minimum radius, final velocity, signed jump error A maxwell 9.38044827764896 0.6986984544665956 0.11503032504517421 9.71445146547012e-16
+trial, action, arrival retarded span, minimum radius, final velocity, signed jump error B maxwell 10.283563326904163 0.62 -0.06309753961772173 1.0547118733938987e-15
+trial, action, arrival retarded span, minimum radius, final velocity, signed jump error C gauge 8.266226964332601 0.62 -0.0777428586978892 1.0269562977782698e-15
+trial, action, arrival retarded span, minimum radius, final velocity, signed jump error D smooth 5.487930944510991 0.62 -0.20081636124158034 1.3322676295501878e-15
+PASS generated records include a reflected shell and distinct nonlinear constitutive laws

@@ -1,0 +1,18 @@
+trial, stride, max errors in m M R V E and 4pi p A 32 3.683e-05 3.1589e-05 9.2452e-05 5.507e-05 5.5421e-06 2.9752e-05
+trial, stride, max errors in m M R V E and 4pi p A 8 7.883e-07 6.7613e-07 1.9834e-06 1.1758e-06 1.1865e-07 6.3516e-07
+trial, stride, max errors in m M R V E and 4pi p A 2 1.3306e-08 1.1413e-08 3.3504e-08 1.9833e-08 2.0029e-09 1.0644e-08
+trial, stride, max errors in m M R V E and 4pi p A 1 1.6846e-09 1.4449e-09 4.24e-09 2.5108e-09 2.5356e-10 1.3475e-09
+turning-sample signed velocity and pressure error A -8.392709944987203e-05 1.3469231563423278e-09
+trial, stride, max errors in m M R V E and 4pi p B 32 4.4652e-05 3.8251e-05 9.4397e-05 6.7287e-05 8.0464e-06 0.00011711
+trial, stride, max errors in m M R V E and 4pi p B 8 9.8943e-07 8.4759e-07 2.0918e-06 1.487e-06 1.7823e-07 2.4893e-06
+trial, stride, max errors in m M R V E and 4pi p B 2 1.6842e-08 1.4427e-08 3.5606e-08 2.5293e-08 3.0337e-09 4.1979e-08
+trial, stride, max errors in m M R V E and 4pi p B 1 2.1354e-09 1.8293e-09 4.5146e-09 3.2069e-09 3.8466e-10 5.3151e-09
+trial, stride, max errors in m M R V E and 4pi p C 32 2.6625e-05 2.2829e-05 5.6304e-05 3.9884e-05 4.9547e-06 7.209e-05
+trial, stride, max errors in m M R V E and 4pi p C 8 5.4553e-07 4.6775e-07 1.1537e-06 8.1522e-07 1.015e-07 1.4192e-06
+trial, stride, max errors in m M R V E and 4pi p C 2 9.1134e-09 7.814e-09 1.9273e-08 1.3611e-08 1.6956e-09 2.3492e-08
+trial, stride, max errors in m M R V E and 4pi p C 1 1.1521e-09 9.8781e-10 2.4364e-09 1.7206e-09 2.1435e-10 2.9651e-09
+trial, stride, max errors in m M R V E and 4pi p D 32 8.2456e-06 7.0603e-06 1.6703e-05 1.2446e-05 1.5928e-06 2.3425e-05
+trial, stride, max errors in m M R V E and 4pi p D 8 1.5092e-07 1.2923e-07 3.0573e-07 2.2735e-07 2.9158e-08 4.0027e-07
+trial, stride, max errors in m M R V E and 4pi p D 2 2.454e-09 2.1012e-09 4.9713e-09 3.6964e-09 4.7412e-10 6.4094e-09
+trial, stride, max errors in m M R V E and 4pi p D 1 3.0855e-10 2.642e-10 6.2506e-10 4.6476e-10 5.9614e-11 8.0448e-10
+PASS withheld mass and constitutive trajectories including the radial turning point

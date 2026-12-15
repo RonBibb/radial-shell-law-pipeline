@@ -1,0 +1,4 @@
+samples and mean squared sound speed endpoints 2049 [0.6219049123465 +/- 8.36e-15] [0.6782425875426 +/- 2.71e-14]
+samples and mean squared sound speed endpoints 1025 [0.6023419060512 +/- 4.86e-14] [0.6986465576338 +/- 3.50e-14]
+samples and mean squared sound speed endpoints 513 [0.5604223019909 +/- 1.14e-14] [0.7453691523988 +/- 2.01e-14]
+PASS every withheld R and stress enclosure covered; finite line rejects a stiff approach

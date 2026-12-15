@@ -1,0 +1,2 @@
+minimum 30% two-sided phase coverage, tested/kept boxes and observed receiver time bands 20329 4244 [['[4.06363748166276275372317 +/- 1.55e-24]', '[4.50404058549119292950442 +/- 1.55e-24]'], ['[4.61340900670486288857094 +/- 2.02e-24]', '[4.66075926271016496014229 +/- 1.92e-24]']]
+PASS exhaustive necessary-condition pruning for unmarked centers within the stated coverage domain

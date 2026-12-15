@@ -1,0 +1,6 @@
+case, most resolved terminal pressure difference normalized by launch enthalpy, lower/true/upper A [0.619834197 +/- 4.61e-10] [0.624012473 +/- 6.15e-11] [0.626361995 +/- 1.19e-10]
+case, most resolved terminal pressure difference normalized by launch enthalpy, lower/true/upper B [0.833642698 +/- 1.71e-10] [0.838557906 +/- 1.31e-10] [0.840487716 +/- 1.08e-11]
+case, most resolved terminal pressure difference normalized by launch enthalpy, lower/true/upper C [0.606555202 +/- 4.95e-10] [0.610793229 +/- 2.99e-10] [0.612957515 +/- 3.32e-10]
+case, most resolved terminal pressure difference normalized by launch enthalpy, lower/true/upper D [1.08024691 +/- 3.59e-9] [1.08024691 +/- 3.59e-9] [1.08024691 +/- 3.59e-9]
+case, most resolved terminal pressure difference normalized by launch enthalpy, lower/true/upper E [+/- 1.51e-17] [+/- 9.86e-41] [+/- 1.07e-8]
+PASS every withheld weak and strict stress across six nested tag sets and five action laws

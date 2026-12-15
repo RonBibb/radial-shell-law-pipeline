@@ -1,0 +1,9 @@
+J, latest, straight signed-junction flight, order change, inside directed enclosure .1 False 1.813397903803557 3.0173e-19 [1.813398 +/- 2.56e-7]
+J, latest, straight signed-junction flight, order change, inside directed enclosure .1 True 3.3871600673471896 2.1906e-18 [3.387160 +/- 5.19e-7]
+J, latest, straight signed-junction flight, order change, inside directed enclosure .01 False 3.0023166827343734 6.7544e-15 [3.002317 +/- 8.72e-7]
+J, latest, straight signed-junction flight, order change, inside directed enclosure .01 True 5.8528103545785935 1.9642e-14 [5.852810 +/- 8.12e-7]
+J, latest, straight signed-junction flight, order change, inside directed enclosure 1e-4 False 5.4604371545539188 3.1424e-17 [5.460437 +/- 9.39e-7]
+J, latest, straight signed-junction flight, order change, inside directed enclosure 1e-4 True 11.632035075788772 2.3849e-18 [11.632035 +/- 5.34e-7]
+J, latest, straight signed-junction flight, order change, inside directed enclosure 1e-8 False 10.225477239354723 3.4089e-14 [10.22548 +/- 3.52e-6]
+J, latest, straight signed-junction flight, order change, inside directed enclosure 1e-8 True 23.459418695019666 6.6845e-15 [23.459419 +/- 7.38e-7]
+PASS independent critical source and unrestricted radial coordinates, both extremal clocks

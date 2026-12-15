@@ -1,0 +1,6 @@
+withheld turn, full timing enclosure width [7.1351053297253 +/- 3.37e-14] 8.760353056302961e-07
+phase, independently propagated state, certified full widths [2.0906679 +/- 2.40e-8] ['[0.764095296 +/- 1.20e-10]', '[0.190406976 +/- 1.22e-10]', '[0.0961303742 +/- 2.81e-11]'] [0.040251224709209055, 0.0726445117034018, 0.13342326343990862]
+phase, independently propagated state, certified full widths [2.8509107 +/- 4.01e-8] ['[0.857257885 +/- 1.06e-10]', '[0.137423753 +/- 3.45e-10]', '[0.0443967029 +/- 3.11e-11]'] [0.023361413332168013, 0.03464241081383079, 0.04365670104743913]
+phase, independently propagated state, certified full widths [3.4210929 +/- 1.20e-8] ['[0.944907410 +/- 4.62e-11]', '[0.108058779 +/- 2.29e-10]', '[0.0154851391 +/- 3.83e-11]'] [0.00863551237853244, 0.019214473169995472, 0.01539974425395485]
+actual widths for inner and outer mass, enclosures [0.04042560193920508, 0.03537239908473566] ['[0.2 +/- 0.0233]', '[0.3 +/- 0.0501]']
+PASS independent withheld turn, masses, and all three timing-only material states

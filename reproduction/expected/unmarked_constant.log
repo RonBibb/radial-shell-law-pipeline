@@ -1,0 +1,2 @@
+paired extent, input U range, visited boxes, retained boxes, disjoint enclosing intervals, bounded turn U 1.25 [3.964984368 +/- 4.01e-10] [5.622703316 +/- 3.97e-11] 3665 1237 1 [['[4.173663050934158253065 +/- 1.26e-22]', '[5.181616084656343097675 +/- 4.14e-22]']]
+PASS global necessary-condition scan for unmarked turns with declared common phase coverage

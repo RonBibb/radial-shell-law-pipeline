@@ -1,0 +1,7 @@
+case, one-tag matching constant speed squared, two-tag residual wrt lower and upper mixture line bi90 [0.882303448732 +/- 1.38e-13] [-0.00827123769704 +/- 4.81e-15] [-0.0116152745684 +/- 4.47e-14]
+sharp maximum independent absolute error at the two centered readings; half for two model-class noise balls [0.00148486603206 +/- 1.75e-15] [0.00148486603206 +/- 1.75e-15] [0.000742433016031 +/- 1.26e-16]
+case, one-tag matching constant speed squared, two-tag residual wrt lower and upper mixture line bi99 [0.987993915994 +/- 1.49e-13] [-0.00170436770064 +/- 2.94e-15] [-0.00229705036686 +/- 1.25e-15]
+sharp maximum independent absolute error at the two centered readings; half for two model-class noise balls [0.000214507470174 +/- 2.56e-16] [0.000214507470174 +/- 2.55e-16] [0.000107253735087 +/- 1.28e-16]
+case, one-tag matching constant speed squared, two-tag residual wrt lower and upper mixture line mixture [0.607043206778 +/- 5.00e-13] [0.00267915666592 +/- 2.90e-16] [-0.00166863508725 +/- 2.40e-15]
+case, one-tag matching constant speed squared, two-tag residual wrt lower and upper mixture line single [0.670000000000 +/- 3e-17] [+/- 2.74e-39] [-0.00444698993721 +/- 3.22e-15]
+PASS one-tag alias, two-tag strict nonlinear exclusions and positive mixture control

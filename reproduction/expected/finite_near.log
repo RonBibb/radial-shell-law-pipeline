@@ -1,0 +1,2 @@
+known D, recovered proper normalization, full m/M widths [1.488888889 +/- 1.12e-10] ['[0.799889169633388519287109 +/- 3.75e-25]', '[0.800241430290043354034424 +/- 1.72e-25]'] [0.0004792627046299458, 0.0004196100458102592]
+PASS finite static receiver inverse used measured local line and known detector radius

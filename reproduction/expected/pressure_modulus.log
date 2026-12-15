@@ -1,0 +1,4 @@
+width, causal derivative enclosure, peak line discrepancy/h^2, peak 4pi pressure discrepancy/h .0025 [0.452916786 +/- 7.47e-11] [0.780880369 +/- 2.47e-10] 0.2397350719540725 0.013869386957437837
+width, causal derivative enclosure, peak line discrepancy/h^2, peak 4pi pressure discrepancy/h .00125 [0.453032270 +/- 7.39e-11] [0.780294970 +/- 3.23e-10] 0.23920533465116023 0.013865790486197873
+width, causal derivative enclosure, peak line discrepancy/h^2, peak 4pi pressure discrepancy/h .000625 [0.453088539 +/- 2.79e-10] [0.780002673 +/- 1.57e-10] 0.2389327934793073 0.01386399225057789
+PASS localized strictly causal material perturbations and same-receiver-time sharpness example

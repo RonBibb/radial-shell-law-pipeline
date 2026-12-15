@@ -1,0 +1,7 @@
+physical errors in delta,eta; worst corner; guaranteed infinite-wait J floor [1.0000000e-6 +/- 3e-18] 0 [0.1700643059164 +/- 1.09e-14] [1.000000000000 +/- 3e-18] [0.0037169890789049 +/- 2.56e-17]
+positive source monotonicity, branch and dust guard lower bounds ['[0.19383838 +/- 2.70e-10]', '[0.36339244 +/- 4.68e-9]', '[0.17580478 +/- 3.82e-9]']
+physical errors in delta,eta; worst corner; guaranteed infinite-wait J floor [1.0000000e-8 +/- 1e-20] 0 [0.1700652959164 +/- 1.09e-14] [1.000000000000 +/- 3e-18] [0.00037214359750448 +/- 3.61e-18]
+positive source monotonicity, branch and dust guard lower bounds ['[0.19389791 +/- 2.28e-9]', '[0.36340685 +/- 3.36e-9]', '[0.17584030 +/- 9.84e-10]']
+physical errors in delta,eta; worst corner; guaranteed infinite-wait J floor 0 [1.0000000e-5 +/- 3e-17] [0.1700653059164 +/- 1.09e-14] [1.000010000000 +/- 3e-17] [0.00076486417961053 +/- 3.68e-18]
+positive source monotonicity, branch and dust guard lower bounds ['[0.19389510 +/- 3.41e-9]', '[0.36340689 +/- 3.78e-9]', '[0.17583414 +/- 3.46e-9]']
+PASS attainable uncertainty floors from actual worst physical source

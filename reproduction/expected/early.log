@@ -1,0 +1,5 @@
+stiff and terminal soft one-sided rates, fastest-flight log coefficient [1.557034791588 +/- 4.06e-13] [2.565876204097 +/- 1.99e-13] [0.5159884112653 +/- 6.88e-15]
+j, earliest flight, normalized prefactor [0.010000 +/- 1e-11] [3.00232 +/- 4.55e-6] [3.3649 +/- 2.67e-5]
+j, earliest flight, normalized prefactor [0.00010000 +/- 3e-13] [5.46044 +/- 4.52e-6] [3.9438 +/- 3.21e-5]
+j, earliest flight, normalized prefactor [1.0000e-8 +/- 1e-17] [10.22548 +/- 4.46e-6] [4.0414 +/- 5.58e-5]
+PASS directed earliest flight

@@ -1,0 +1,4 @@
+grid, tested causal inequalities, number of d boxes, integrated phase error 48 346 669 [4.95645843e-9 +/- 2.07e-18]
+unmarked turn, carrier, outer and inner gravitational masses ['[4.83259827438184030370195 +/- 4.23e-24]', '[4.83259830431292874477279 +/- 3.13e-24]'] ['[1.36999970553887262525450 +/- 1.59e-24]', '[1.37000029446738391669669 +/- 6.4e-27]'] ['[0.249999528517946600914001 +/- 4.65e-25]', '[0.250000471016392111778259 +/- 2.78e-25]'] ['[0.177195333992037740156178 +/- 3.94e-26]', '[0.177222585790494713275933 +/- 2.37e-25]']
+material pressure at two prespecified withheld radii [[0.85000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.54e-73], [0.90500000000000000000000000000000000000000000000000000000000000000000000 +/- 3.18e-73]] ['[0.036 +/- 4.60e-4]', '[0.027 +/- 3.38e-4]']
+PASS geometry and unanchored mass recovered using phase fractions on a receiver trace with no marked turning point, radii or switch

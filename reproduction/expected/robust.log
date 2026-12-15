@@ -1,0 +1,4 @@
+delta error, eta error, finite wait, sharp J bracket, infinite-wait floor 1e-6 0 10 [0.0037180651106776 +/- 4.36e-17] [0.0037181081519486 +/- 4.78e-17] [0.0037169890789049 +/- 2.56e-17]
+delta error, eta error, finite wait, sharp J bracket, infinite-wait floor 1e-6 0 15 [0.0037169890789049 +/- 2.56e-17] [0.0037170321201758 +/- 3.44e-17] [0.0037169890789049 +/- 2.56e-17]
+delta error, eta error, finite wait, sharp J bracket, infinite-wait floor 1e-6 0 20 [0.0037169890789049 +/- 2.56e-17] [0.0037170321201758 +/- 3.44e-17] [0.0037169890789049 +/- 2.56e-17]
+PASS finite physical-error survival bounds with relocated regularized saddle

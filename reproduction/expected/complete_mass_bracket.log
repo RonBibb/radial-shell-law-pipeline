@@ -1,0 +1,8 @@
+Certified endpoint slab on 64 panels of [.71, .84], piece 2
+Certified endpoint slab on 1496 panels of [.84, .88], piece 1
+Certified endpoint slab on 64 panels of [.88, 1], piece 0
+Reference and exact upper interior mass: [0.1772210454457529085497 +/- 1.25e-23]
+Lower interior mass enclosed: [0.17648441307 +/- 5.76e-12]
+Whole-band width strictly between 0.000736632370 and 0.000736632373
+Soft-side excluded squared sound speed at R=.84: [-2.45137727205e-12 +/- 3.60e-24]
+PASS complete-motion causal bracket, in units of launch radius

@@ -1,0 +1,6 @@
+noise, certified full width for pointwise c and expected truth 1e-7 [0.13962627 +/- 2.64e-9] [0.952978771597 +/- 3.18e-13]
+noise, certified full width for pointwise c and expected truth 1e-9 [0.023215001 +/- 3.96e-10] [0.952978771597 +/- 3.18e-13]
+noise, certified full width for pointwise c and expected truth 1e-11 [0.0036540041 +/- 1.45e-11] [0.952978771597 +/- 3.18e-13]
+noise, certified full width for pointwise c and expected truth 1e-13 [0.00057622139 +/- 3.17e-12] [0.952978771597 +/- 3.18e-13]
+noise, certified full width for pointwise c and expected truth 1e-15 [9.3170442e-5 +/- 2.83e-14] [0.952978771597 +/- 3.18e-13]
+PASS withheld turn acceleration and sound speed enclosed at every noise resolution

@@ -1,0 +1,5 @@
+all causal curves with launch stress only: lapse, exterior root, dust ordering, height slope margin, factored stiff double-root lower bound ['[0.128821590 +/- 1.61e-11]', '[0.363538278 +/- 2.67e-10]', '[0.177946306 +/- 3.09e-10]', '[0.132961869 +/- 2.84e-10]', '[0.00104585759 +/- 2.92e-12]']
+approach J, rigorous latest first arrival, exp prefactor j exp(lambda T/2) [0.01000000 +/- 1e-13] [5.852810 +/- 8.12e-7] [0.952509 +/- 5.42e-7]
+approach J, rigorous latest first arrival, exp prefactor j exp(lambda T/2) [0.0001000000 +/- 3e-15] [11.632035 +/- 5.34e-7] [0.856759 +/- 3.78e-7]
+approach J, rigorous latest first arrival, exp prefactor j exp(lambda T/2) [1.000000e-8 +/- 1e-19] [23.459419 +/- 7.38e-7] [0.854606 +/- 6.81e-7]
+PASS directed optimal survival times

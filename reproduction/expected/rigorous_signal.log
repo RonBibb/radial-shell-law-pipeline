@@ -1,0 +1,3 @@
+terminal validated radius and numerical enclosure radius [0.9250723909 +/- 5.34e-11] [3.7146482e-11 +/- 3.09e-19]
+samples, terminal radius, maximum allowed abs frequency error, true squared sound speed 2049 [0.9250723909 +/- 5.34e-11] [1.0000e-8 +/- 3e-17] [0.65000 +/- 3e-10]
+PASS all finite noisy frequency bins contain the validated coupled shell/light solution

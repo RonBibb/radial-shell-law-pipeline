@@ -1,0 +1,4 @@
+phase, steps, retarded length, radius at edge, interpolation & timestamp/rounding error -1 4389 [4.677651852 +/- 1.14e-11] [0.7979067889 +/- 3.43e-11] [2.3671813e-9 +/- 2.69e-17] [5.26052e-17 +/- 1.48e-24]
+phase, steps, retarded length, radius at edge, interpolation & timestamp/rounding error 1 4096 [3.886201457 +/- 4.05e-10] [0.8176161227 +/- 2.35e-11] [6.5862259e-9 +/- 2.77e-17] [1.62338e-16 +/- 4.62e-22]
+maximum absolute error in continuous relative line [6.5862262523e-9 +/- 7.66e-21]
+PASS independent phase grids, canonical reflected ordinary material, truth withheld

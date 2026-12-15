@@ -1,0 +1,4 @@
+nominal interior mass range, full widths at withheld radii (4pi density & pressure) ['[0.177119252462009474601647 +/- 4.03e-25]', '[0.177235604759491555359265 +/- 3.54e-25]'] [[0.00025394137446710374, 0.0015032101691758726], [0.00021489840355570777, 0.0005278492617435404]]
+optical_noise interior mass range, full widths at withheld radii (4pi density & pressure) ['[0.171851976929345834603778 +/- 4.24e-25]', '[0.177948071193994689336292 +/- 1.49e-25]'] [[0.013187700096750632, 0.03301276930142194], [0.011319205717882141, 0.022222732310183346]]
+optical_coarse interior mass range, full widths at withheld radii (4pi density & pressure) ['[-2.02542331173560796742095e-5 +/- 3.20e-29]', '[0.235643395858620152694130 +/- 4.99e-25]'] [[0.55406887922436, 1.0710932482033968], [0.5071440581232309, 1.4975523725152016]]
+PASS true internal and external masses and both unobserved causal material states enclosed

@@ -1,0 +1,5 @@
+all causal curves with launch stress only: lapse, exterior root, dust ordering, height slope margin, factored stiff double-root lower bound ['[0.128821590 +/- 1.61e-11]', '[0.363538278 +/- 2.67e-10]', '[0.177946306 +/- 3.09e-10]', '[0.132961869 +/- 2.84e-10]', '[0.00104585759 +/- 2.92e-12]']
+s interval center and half-width 0.469837512257535039294218787268148144650983005 1e-42
+source residual endpoints and derivative bound [-1.5e-43 +/- 3.91e-45] [1.5e-43 +/- 4.97e-45] [0.1469547233448 +/- 4.62e-14]
+exact xi=1 saddle and impact enclosures [0.6550670711098674904109513093187288915564 +/- 4.22e-41] [0.1700653059163891687381519209239071824118 +/- 4.65e-41]
+PASS unique exact physical source in interval and global ordinary stiff peak

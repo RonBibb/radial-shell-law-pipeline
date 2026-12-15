@@ -1,0 +1,4 @@
+phase, nodes, receiver span, largest continuous interpolation error and time rounding -1 13308 [7.13510532973 +/- 4.72e-12] [3.7350750e-9 +/- 4.32e-17] [9.5412059e-16 +/- 1.22e-24]
+phase, nodes, receiver span, largest continuous interpolation error and time rounding 1 13190 [5.16991682689 +/- 4.75e-12] [1.1593702e-8 +/- 5.39e-17] [9.4963787e-16 +/- 2.42e-24]
+true relative rest scale from turning point to launch and peak near .82 [1.10831210912 +/- 2.69e-12] [0.956965565044 +/- 3.32e-13] [1.33391464951 +/- 1.02e-12]
+PASS full incoming launch and outgoing return records with reversible state-dependent emission calibration
