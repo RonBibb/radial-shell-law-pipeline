@@ -1,0 +1,395 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,array,embedfile}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=teal,urlcolor=teal]{hyperref}
+\usepackage{xcolor}
+\definecolor{teal}{RGB}{20,87,93}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\cs}{c_{\mathrm s}^2}
+\newcommand{\eff}{\mathrm{eff}}
+\setlength{\emergencystretch}{1.2em}
+\title{Numerical methods and supplementary experiments for\\\emph{Mass bounds and equation-of-state recovery\\from the light of a bouncing shell}}
+\author{Ronald Bibb\\[2pt]\small Liberty University, Lynchburg, Virginia, USA\\
+\small \href{mailto:rbibb5@liberty.edu}{rbibb5@liberty.edu}}
+\date{\small 17 December 2026\\[3pt]\small Reserved version DOI \texttt{10.5281/zenodo.25247268}}
+
+\begin{document}
+\embedfile[mimetype=application/zip,desc={Synthetic observations, verification programs and expected outputs}]{reproduction.zip}
+\maketitle
+The primary article is R. Bibb, \href{radial-shell-law.pdf}{\emph{Mass bounds and equation-of-state recovery from the light of a bouncing shell}} (17 December 2026). This supplement contains \texttt{reproduction.zip} as an attachment. Save it from the attachments panel or run \texttt{pdfdetach -saveall radial-shell-supplement.pdf}. It includes the exact inputs, programs and logs for the reported results. An earlier \href{https://github.com/RonBibb/radial-shell-law-pipeline/tree/ea18404040e2e9472a751f01943f0e3125c075e8/reproduction}{public software snapshot} includes the continuous-record mass certificate. The original 11 December article and its 94-step package are archived at \href{https://doi.org/10.5281/zenodo.25082239}{doi:10.5281/zenodo.25082239}.
+
+In units \(G=c_{\rm light}=1\), \(R\) is the areal radius, \(V=\dot R\) its proper-time derivative, \(m,M\) the interior and exterior Schwarzschild masses, \(\Delta=M-m\), and \(f=1-2M/R>0\). Write \(B=\sqrt{f+V^2}\), \(D=\sqrt{B^2+2\Delta/R}\), \(Q=V^2\) and \(E=4\pi R^2\sigma=R(D-B)\). On the ordinary positive branch the first integral and first law are
+\begin{equation}
+ B=\Delta/E-E/(2R),\qquad E_R=-8\pi Rp,\qquad
+ n=R^{-2},\qquad \sigma_n=(\sigma+p)/n,\qquad c_{\rm s}^2=\dd p/\dd\sigma .
+ \label{eq:base}
+\end{equation}
+Here \(p,\sigma\) are surface pressure and density, and \(\sigma+p\) is the enthalpy per unit area. For the direct outward radial ray the received frequency is \(F=H(B+V)\), where \(H\) is the comoving frequency. At equal radii on the two legs set \(P=F_+F_-\) and \(C=(F_++F_-)/(2\sqrt P)=B/\sqrt f\). Radius, mass and time in the numerical examples are in units of the launch radius \(b\). The preparations use an incoming dust shell of gravitational mass increment \(\delta\) and specific energy \(\xi\). The companion \texttt{reproduction.zip} contains the inputs and checks described in the main article.
+
+\section{Paired measurements and finite accuracy}
+The synthetic source has successive values \(1,0,1\) of \(c_{\rm s}^2\) as \(R\) decreases through 0.88 and 0.84. The receiver at infinity records \((U_i^-,F_i^-;U_i^+,F_i^+)\) at five or six identified equal-radius pairs. Only the generator and withheld truth files know the true radii and stresses. Table~1 of the article uses files without a radius field. A separate known-radius experiment has different inputs.
+
+\subsection{Input errors and exterior calibration}
+Each frequency and each timestamp lies in a closed interval centered on its reported value with absolute radius \(2\times10^{-12}+\epsilon_{\rm add}\), where \(\epsilon_{\rm add}\) is the listed increment in the respective units. No probability model is assumed. Interval products give \(P_i=F_i^-F_i^+\); means give \(S_i=(F_i^++F_i^-)/2\) and \(X_i=-(U_i^-+U_i^+)/2\). The two emission times at \(R_i\) average to the common Schwarzschild turn time \(t_{\rm turn}\). With retarded time \(U=t-r_*(R)\), the negative mean arrival time is \(X_i=r_*(R_i)-t_{\rm turn}\). For a receiver reporting \(U=t-r_*+U_0\), define \(X(R)=r_*(R)-t_{\rm turn}-U_0\). Thus \(X_i=X(R_i)\) and \(X_j-X_i=r_*(R_j)-r_*(R_i)\). The ratio of successive \(X\) differences on the first, middle and last pairs bounds \(h=H^2\) by monotone bisection. An absolute difference sets \(M\), then \(R_i=2Mh/(h-P_i)\).
+
+\subsection{Interior mass from the nodal chords}
+For \(q=\Delta/M=(M-m)/M\in[0,1]\) define scaled coordinates
+\[
+ N_i=(h-P_i)^2,\qquad Y_i=N_i/\bigl(S_i+\sqrt{S_i^2+q(h-P_i)}\bigr).
+\]
+The physical coordinates are \(n_i=N_i/(2Mh)^2\) and \(4\pi\sigma_i=qY_i/(2M h^{3/2})\), with common positive scale factors for positive gap. The closed search interval includes the limiting zero-gap endpoint conservatively. On every triple, convexity of density in \(n\) puts the middle \(Y\) below the chord in \(N\), and concavity in \(n^2\) puts it above the chord in \(N^2\). The five- and six-pair fits test both inequalities on all \(\binom{5}{3}\) and \(\binom{6}{3}\) triples, respectively. These are necessary inequalities for any placement. The five-pair spectral theorem in the article's Appendix~C requires two triples with opposite chord equalities and a common endpoint.
+
+Interval partial derivatives in the shared \(h,q\) and a centered mean-value expansion limit cancellation. Discard a box only when the lower bound of a signed violation is strictly positive. Bisect surviving \(q\)-boxes, then take their hull at the stopping width. The five-pair stopping widths for the nominal, \(10^{-10},10^{-8},10^{-7}\) rows are \(10^{-8},10^{-7},10^{-6},10^{-5}\). The six-pair widths are \(5\times10^{-9},10^{-7},2\times10^{-6}\). Chord and secant bounds enclose density and slope at the withheld probes, hence \(p=n\sigma_n-\sigma\). For the six-point gap the endpoint slopes and area deficit bound the corner and the pressure envelope. Each retained box passes necessary tests to the available precision.
+
+\paragraph{Validation and reporting.}
+The five-pair score checks the two masses, every measured radius, the carrier and both withheld density/pressure states. The six-pair score checks the masses, the carrier, the envelope corner and density/pressure at \(R=0.875,0.88,0.89\). The article rounds full interval widths upward. For example, the five-pair \(\epsilon_{\rm add}=10^{-8}\) width for \(4\pi p(0.85)\) is \(0.00846074\) before reporting \(0.00847\). The forward radius quadrature and an independent proper-time evolution agree at all ten emissions, with maximum differences \(4.08\times10^{-14}\) in frequency and \(5.24\times10^{-14}\) in relative time. Increasing the middle half-duration by \(0.025\) preserves all observed means and frequencies, yet fails both adjacent flight-time intervals.
+
+These synthetic checks propagate stated per-reading errors. They assume perfectly calibrated units and test radiation with no stress-energy backreaction. Establishing an observational error model or a tolerance to emitted energy would require independent information about the source and receiver.
+
+\paragraph{What the interpolated gap can hide.}
+At \(\epsilon_{\rm add}=10^{-8}\) the six-pair calculation puts the envelope corner in \([0.87993778,0.88009916]\) and bounds the uniform scaled pressure offset by \(0.001209\) in the middle-node band. Three smoothed corners at widths \(0.012,0.006,0.003\) illustrate how area and changes in the six regular measurements are second order in width while the central pressure change is first order. The phase-equilibrium test checks the supporting tangent, constant pressure and chemical potential at 126 states. A separate integration at two tolerances illustrates the analytical isolated-contact construction. It is outside the historical 94-step count.
+
+\subsection{Why two pairs can leave the mass scale free}
+Take a smooth two-pair return with strict positive margins on density, enthalpy, both material derivative bounds and the ordinary branch from its simple turn to the outer sample. A local example has \(m=0\), \(M=0.1\), \(R_t=1\), the positive junction density, \(p_t=\sigma_t/10\) and \(\cs=1/2\). Then \(R_tQ_R=1.4\sqrt{0.8}-1>0\), so two sufficiently nearby radii on the larger-\(R\) side satisfy these hypotheses. Hold the observed products and paired means fixed. For nearby \(h=H^2\), choose \(M(h)=(X_2-X_1)/[2K(h;P_1,P_2)]\) as in the article. The integrand of \(K\) decreases strictly with \(h\), so the exterior mass changes. Set \(R_i(h)=2M(h)h/(h-P_i)\). Choose a smooth increasing map \(\phi_h\) fixing the turn and carrying the original radii to \(R_i(h)\), for example the quadratic interpolant near the identity. Set \(Q_h(\phi_h(R))=(h_0/h)Q_0(R)\). The frequency products, signed differences and paired-mean difference agree.
+
+In each of the two open flight intervals multiply \(Q_h\) by \(1+\epsilon_j g_j\), where \(g_j\) is a nonnegative smooth bump supported inside that interval. Each flight has strictly negative derivative with respect to its own bump coefficient at the reference, since \(\partial_Q[\sqrt{f+Q}/(f\sqrt Q)]=-1/[2Q^{3/2}\sqrt{f+Q}]\). The derivative with respect to the other coefficient vanishes. Substitution \(R=R_t+z^2\) gives smooth dependence at the simple turn. The implicit function theorem chooses both coefficients to preserve the two durations. A common time origin restores all four readings. Keep the interior mass fixed. The new junction density and its first two derivatives vary continuously, so the strict material margins persist on the compact segment. This gives compatible return families with the same two optical pairs and different exterior masses; additional material or source information can change that conclusion.
+
+\section{An entire return and an unequal crop}
+\subsection{Two mass cuts from three timed pairs}
+Take the three marked radii \(0.84,0.88,0.98\) from the original five-pair saturated experiment. Only the generator uses these radii. The inverse reads the paired timestamps and frequencies, their units and errors from \texttt{data/three-pair-optical.json}. For each trial mass it encloses the exterior calibration, constructs the endpoint chords in \(n\) (inner interval) and \(n^2\) (outer interval), and tests the appropriate chord time against the measured half-duration difference. Strict separation gives the full one-sided exclusion by the curvature argument in the article. No flight times from the true shell enter the inverse.
+
+The kernel is integrated in the affine frequency-product coordinate between two uncertain endpoints. At the parameter midpoint, composite Simpson quadrature on 512 panels uses interval fourth derivatives for its remainder. Enclosures of the first partial derivatives over the full parameter box propagate calibration and measurement uncertainty. A certified test on a physical ordinary chord is required before accepting each mass cut. Starting at \(m=0\) and \(63/64\) of the lower exterior-mass bound, 29 bisection steps search for two strict exclusions. Unresolved comparisons do not certify a cut. For total per-reading errors \(2\times10^{-12},1.02\times10^{-10},1.0002\times10^{-8}\) the outer widths are respectively below \(2.02\times10^{-8},1.00\times10^{-6},1.07\times10^{-4}\), in launch-radius units. This first enclosure is also used in the pressure calculation below. Article Table~1 gives the sharp diameters obtained below using the same paired readings.
+
+\subsection{How much interior-mass ambiguity do the errors permit?}
+Fix the twelve reported numbers of the three-pair saturated example. At tolerance \(\epsilon\), let \(\mathcal M_\epsilon\) contain the masses of shells whose predicted timestamps and frequencies each differ from the corresponding reported number by at most \(\epsilon\), in the respective normalized units. Its diameter is \(\sup\mathcal M_\epsilon-\inf\mathcal M_\epsilon\).
+
+\paragraph{Earlier enclosures and attainable subintervals.}
+Two simpler certificates help distinguish exclusion from physical realization. One propagates derivatives of a signed measured-minus-chord time directly from the twelve raw coordinates \(v\). For the optical equation \(g(h,v)=K_{23}(X_2-X_1)-K_{12}(X_3-X_2)=0\), \(g_h\) excludes zero and \(h_{v_j}=-g_{v_j}/g_h\). At fixed mass the shared derivatives retain signed cancellations. Positive tests excluding both tails confine all compatible masses at the largest error to \([0.17720392,0.17722698]b\).
+
+A second certificate connects physical stiff--soft--stiff shells by 24 segments in parameter space. Candidate paths were proposed using the known synthetic generator. Acceptance uses the supplied proposals and the twelve readings. The code verifies regularity and a simple turn along each segment, integrates with \(R=R_t+z^2\), and bounds every reading's interpolation error by \(\sup|Y''|\,\Delta\lambda^2/8\). This establishes continuous compatible mass intervals of widths at least \(1.60\times10^{-9},8.0\times10^{-8},8.5\times10^{-6}\) in launch-radius units for the respective tolerances. The candidates may vary in exterior mass, material, carrier, sampled radii and turn time on the common receiver clock. The tests leading to the sharp result below use the same readings and units.
+
+\paragraph{The attained minimum and maximum.}
+For a raw vector \(v\) in the closed twelve-dimensional error box, calibrate its exterior, carrier and radii from that vector. Write \(T_{12}(v),T_{23}(v)\) for the measured durations on the inner and outer cells in order of increasing radius. On that same geometry, \(C_0(v,m)\) and \(C_1(v,m)\) are the trial flight times of the respective \(n\)-linear and \(n^2\)-linear endpoint density chords. Define
+\[
+ G_-(v,m)=T_{12}(v)-C_0(v,m),\qquad
+ G_+(v,m)=C_1(v,m)-T_{23}(v).
+\]
+For each measurement tolerance and each of two candidate extremal masses \(m_-,m_+\), the corresponding chord traverses on the ordinary branch throughout the raw box. To find the least signed residual, bound its partial derivatives with respect to the twelve readings, including the implicit optical calibration. A derivative of fixed sign puts the minimum on the corresponding boundary face. For these six tests, fixing the coordinates whose derivative signs are resolved on the full box gives a smaller face on which all remaining signs resolve. This reduces each minimum to a vertex \(v_-\) or \(v_+\). The signs hold over the certified enclosure of the respective mass. On the two full chord cells at the largest error, the kinetic function satisfies \(Q>0.0215\) and \(Q>0.0154\), respectively, for all raw readings.
+
+To establish equality at a vertex we solve the twelve forward reading equations for an ordinary shell with a simple turn. The two trial materials join constant zero and unit pressure derivatives continuously in pressure and density. Each has one additional narrow segment of the opposite derivative on the flank away from the clock equality. Directed integration includes the absolute travel time to the turn. With a numerical proposal as center, an interval bound on its preconditioned Jacobian gives a contraction mapping a closed parameter box into its interior. Each box therefore contains an exact solution. Phase ordering puts the entire inner measured cell on the soft segment for the lower-mass witness, and the entire outer cell on the stiff segment for the upper-mass witness. Hence \(G_-(v_-,m_-)=G_+(v_+,m_+)=0\) exactly. In particular both signed residuals are nonnegative on the entire reading box at their respective masses.
+
+Now fix the raw readings of any physical rival. At \(m_-\), their inner \(n\)-chord has \(C_0\le T_{12}\). Fix this regular chord's boost as an auxiliary orbit. At any smaller interior mass the increased mass gap makes the auxiliary density strictly concave in \(n\), by article Eqs.~(9)--(10). Every admissible profile is convex in \(n\) with the same endpoint densities, so it lies below that auxiliary in the interior. Its flight is strictly shorter than \(C_0\), and it fails these readings. At \(m_+\), the outer \(n^2\)-chord has \(C_1\ge T_{23}\). At any larger interior mass the smaller gap makes the auxiliary strictly convex in \(n^2\); every admissible profile is concave in \(n^2\) and its flight is strictly longer than \(C_1\). Thus \(m_-,m_+\) are the global extrema for the full comparison class. This argument requires regular chords only at the two anchor masses.
+
+The rounded endpoint masses and half-diameters are
+\begin{center}
+\begin{tabular}{@{}llll@{}}\toprule
+Error per reading & \(m_-/b\) & \(m_+/b\) & \((m_+-m_-)/(2b)\)\\\midrule
+\(2\times10^{-12}\) & 0.17722104338 & 0.17722104637 & \(1.498\times10^{-9}\)\\
+\(1.02\times10^{-10}\) & 0.17722094001 & 0.17722109236 & \(7.618\times10^{-8}\)\\
+\(1.0002\times10^{-8}\) & 0.17721070676 & 0.17722564535 & \(7.469298\times10^{-6}\)\\\bottomrule
+\end{tabular}
+\end{center}
+The half-diameters use the unrounded extremal enclosures. For example, at the largest error the rigorous brackets are
+\[
+ 0.1772107067581 < m_-/b < 0.1772107067589,\qquad
+ 0.1772256453544 < m_+/b < 0.1772256453548 .
+\]
+The tight enclosures in the receipt give \(1.49385954<10^5(m_+-m_-)/b<1.49385968\). The midpoint attains worst-case absolute error \((m_+-m_-)/2\), and at least one extreme forces a larger error for every other point estimate. This midpoint conclusion follows from the extrema alone.
+
+\paragraph{Every intermediate mass is compatible.}
+For each tolerance, connect each vertex shell to the same admissible interior shell by linearly interpolating parameters on a sequence of segments. The initial parameter box contains the exact vertex solution. Its readings are known to sit precisely on the measurement boundaries. On a segment with parameter \(t\in[0,1]\), let \(c\) bound \(|Y''(t)|/2\) for one reading. Its deviation from the linear interpolation of its endpoint readings is bounded by \(ct(1-t)\). If the other endpoint has residual \(d<\epsilon\), the linear interpolation has slack at least \(t(\epsilon-d)\). Verifying \(c<\epsilon-d\) at the first segment keeps the entire path inside this reading's error interval, including its exact boundary endpoint. On subsequent segments the verifier uses the smaller of the two endpoint slacks and the uniform remainder \(c/4\). It also verifies the material conditions, phase ordering, ordinary branch and simple turning point along every segment. All twelve readings pass. Each arm needs one segment at the two smaller tolerances; the single-segment enclosure was inconclusive at the largest error, where 24 segments per arm pass. Continuity of the interior mass along the two paths supplies every value between the two attained extrema. Thus the full set \(\mathcal M_\epsilon=[m_-,m_+]\) for each of these three reading boxes.
+
+\subsection{Pressure between the three time samples}
+Let \(z=n^k\) with \(k=1\) for the soft chord or \(k=2\) for the stiff chord, and use \(\rho=4\pi\sigma\) in the numerical units. Between \(z_A\) and \(z_B\) the signed difference \(d=|\rho-\rho_{\rm chord}|\) is nonnegative and concave, with zero endpoints. Assume the test chord traverses. Along the interval between its energy and any traversing competitor, bound the positive clock response to density from below by
+\[
+ w_0\le \left|\frac{\dd R}{\dd z}\right|\frac{D}{n E Q^{3/2}} .
+\]
+For the permitted clock excess relative to the lower chord time, or deficit relative to the upper, let \(\epsilon_T\) be its positive upper bound. Integrating the clock response and the triangle under the concave difference gives
+\[
+ \|d\|_\infty\le d_0=\frac{2\epsilon_T}{w_0(z_B-z_A)}.
+\]
+At an interior point let \(\delta=\min(z-z_A,z_B-z)\). The two tangent inequalities give \(|d'(z)|\le d_0/\delta\). Since \(4\pi p=kz\rho_z-\rho\), the pointwise pressure departure from its own chord is at most \(d_0(1+kz/\delta)\). A uniform alternative uses \(|d''|\le K\). A slope of magnitude \(v\) must change to zero on the way to a maximum of \(d\), requiring a density change of at least \(v^2/(2K)\); hence \(|d'|\le\sqrt{2Kd_0}\). If \(a\le n\le b\), causality and the squared-coordinate chord give \(\rho_n\le s_b=2b\Delta\rho/(b^2-a^2)\). One can take \(K=s_b/a\) for \(k=1\) and \(K=s_b/(4a^3)\) for \(k=2\).
+
+The calculation covers all permitted optical calibrations and the three-pair outer mass interval, split into eight pieces. It uses the two density chords as bounds on energy throughout each portion of the path, and directed clock quadrature to bound \(\epsilon_T\). For each mass piece we bound the chord pressure on 16 subintervals using a midpoint value and interval first derivatives with respect to the shared mass, optical scale, frequency products, mean frequencies and timing span. Adding the smaller applicable departure from the chord gives these outward-rounded pressure enclosures for every admissible comparison material.
+\begin{center}
+\begin{tabular}{@{}lll@{}}\toprule
+Total error per reading & \(4\pi bp(0.86b)\) & \(4\pi bp(0.93b)\)\\\midrule
+\(1.02\times10^{-10}\) & \([0.0360021674,0.0360025231]\) & \([0.0196962836,0.0196965395]\)\\
+\(1.0002\times10^{-8}\) & \([0.0359955922,0.0360337840]\) & \([0.0196913441,0.0197190372]\)\\\bottomrule
+\end{tabular}
+\end{center}
+These are enclosures at fixed radii for this data set. A pressure value or a saturation label is never supplied to the inverse.
+
+\subsection{Moving the middle sample and softening the limiting slopes}
+For a controlled comparison, fix the two outside marks at \(R/b=0.85,0.98\) and the join at \(0.88\). Use four separately generated records and total per-reading error \(1.0002\times10^{-8}\). The outer and intervening pressure derivatives are \(1-\eta\) and \(\eta\); the innermost segment remains stiff. The generator locates the new turn for each material, forms both readings at each marked radius and rounds them with verified error. The inverse uses only the resulting frequencies and timestamps. The table gives conservative full widths in units of \(b\) from the same two tail tests (256 integration panels and 23 bisections).
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+Material slopes & Middle at \(0.88b\) & Middle at \(0.87b\)\\\midrule
+\(1,0\) & 0.00027270 & 0.0133725\\
+\(0.999,0.001\) & 0.0014983 & 0.0145441\\\bottomrule
+\end{tabular}
+\end{center}
+In an adverse case with slopes \(0.99,0.01\) and the middle sample at \(0.89b\), the width rises to \(0.171309b\), about \(97\%\) of the generating mass. A long surviving interval measures the strength of these two tests. Exact ambiguity is established separately for the near-saturated complete record. The full seven-case input series and transcript are in the attachment.
+
+\subsection{Four pairs bracketing an unmarked switch}
+On the same preparation take regular pairs at \(R/b=0.85,0.87,0.90,0.98\). None marks the switch at \(0.88\). Use two distinct optical calibration triples spanning the outer marks, then apply the mass-tail tests to the measured flight in each flanking interval. For arbitrary causal competitors at total per-reading error \(1.0002\times10^{-8}\), the certified mass width is below \(0.000696b\) for the saturated source and \(0.001942b\) for the source with slopes \(0.999,0.001\). The corresponding three-pair bounds with the \(0.90b\) mark omitted were \(0.0133725b\) and \(0.0145441b\).
+
+For the saturated source one can also ask where a putative sharp transition lies. Suppose only that each competitor has one abrupt switch between the two limiting slopes on the sampled band. For each consecutive triple, the intermediate density lies strictly between both pure chords throughout the input and mass boxes. Each triple must therefore straddle the switch, placing it strictly between the second and third observed radii. Its direction is also testable. With the opposite orientation, in any commonly scaled density coordinates the two inner points fix a quadratic \(c n^2+d\), and the two outer points fix a line \(vn+e\), with \(c>0\). Tangency at their join requires \(e-d+v^2/(4c)=0\). The interval check excludes zero for both error levels. Thus a candidate in the assumed sharp class must be stiff on the outer flank and soft on the inner flank. Neither placement nor orientation is supplied to this test.
+
+The two flank secants now determine the endpoint slopes at each trial calibration and mass. Intersect both optical calibration enclosures, propagate their shared variables through the corner formula, and use the mass cuts that allow every causal material. The switch radius lies in \([0.8799650,0.8801324]b\) at total error \(1.0002\times10^{-8}\) and in \([0.8799999987,0.8800000185]b\) at total error \(2\times10^{-12}\). A smooth material need not possess a sharp corner.
+
+\subsection{A four-pair exclusion with finite errors}
+For the near-saturated material of the next section, direct quadrature gives the inward and outward line frequencies and timestamps at four radii. The forward program regularizes the simple turn with \(R=R_{\rm turn}+z^2\), rounds each output to a multiple of \(10^{-12}\) and checks that its enclosure fits the stated \(2\times10^{-12}\) radius. The receiver file contains these readings and pair membership. A separate file records the withheld geometry.
+
+The inverse brackets \(h\) from the first, second and fourth pairs in order of increasing frequency product, then encloses \(M\) and every radius and boost. In the normalized variables \(N,Y\) above, positive scaling preserves the signs of the eight chord margins and the shared-slope excess. Take \(a=N_2, b=N_3, z=(a+b)/2\) in increasing order of \(N\). The first and last intervals require the middle density increment to be at least
+\[
+ \frac{Y_2-Y_1}{a-N_1}(z-a)
+ +\frac{Y_4-Y_3}{N_4^2-b^2}(b^2-z^2).
+\]
+The first term uses monotonicity of the density derivative, the second monotonicity of that derivative divided by \(N\). For each margin we evaluate its midpoint value and add the interval partial derivatives times the independent input displacements. This mean-value enclosure retains every jointly compatible calibration. At total absolute frequency and time errors of \(10^{-6}\) and \(m\in[0.1999,0.2001]\), the least of the eight dimensionless chord margins exceeds \(3.77\times10^{-5}\), while the excess of the normalized required increment over the assigned one exceeds \(2.2\times10^{-4}\). The same check passes at the supplied \(2\times10^{-12}\) digitization errors. These are uniform sign tests on the stated input and mass boxes. They neither estimate an optimal error tolerance nor fit the elapsed flights of surviving masses.
+
+\subsection{A finite angular aperture for isolated pulses}
+Suppose separately identified events supply direct outward photons with impact parameters \(|\ell|\le\ell_{\max}\). At emission \(c_\ell=\sqrt{1-f\ell^2/R^2}\) and \(F_\ell=Hf/(B-Vc_\ell)\). The extra travel time relative to a radial photon from the same event follows by rationalizing the Schwarzschild propagation integral (Poutanen and Beloborodov, Appendix~A of Ref.~22 in the article). Under a common radius floor \(R_{\min}>2M\) along a path let \(c_{\min}=\sqrt{1-(\ell_{\max}/R_{\min})^2}>0\). For frequency use \(|V|\le V_{\max}\), \(H\le H_{\max}\) at each recorded event. Then
+\begin{align*}
+ 0\le U_\ell-U_0&=\int_R^\infty\frac{\ell^2\,\dd r}{r^2c_\ell(r)[1+c_\ell(r)]}
+ \le\frac{\ell_{\max}^2}{R_{\min}c_{\min}(1+c_{\min})},
+\\
+ |F_\ell-F_0|&\le\frac{H_{\max}(\sqrt{1+V_{\max}^2}+V_{\max})^2V_{\max}\ell_{\max}^2}
+ {R_{\min}^2(1+c_{\min})}.
+\end{align*}
+The frequency bound uses \(1-c_\ell=f\ell^2/[R^2(1+c_\ell)]\) and \(f/(B-Vc_\ell)\le B+|V|\). Either bound also applies to a positive-weight average at the same event.
+
+For the preceding four-pair exclusion, restrict both source and competitors to \(R\ge0.70b\), \(|V|\le1/3\), \(H\le2\) in the numerical units and \(\ell_{\max}=0.0005b\). The one-sided delay is below \(1.79\times10^{-7}b\) and the frequency bias below \(3.28\times10^{-7}\). Allow both the original reading and a rival match their own \(10^{-7}\) error. Twice the respective angular bound plus twice this error and the initial \(2\times10^{-12}\) digitization still fit the verified radial \(10^{-6}\) box. Thus \(m/b\in[0.1999,0.2001]\) remains excluded for this collection cone. This argument assumes individual pulse identification. An unresolved blend of multiple emission epochs needs additional information.
+
+The two-pair speed test in article Sec.~6 also survives a wider angular cone for one specified packet. Treat the first two pairs in the three-pair file as reported pulse centroids, each from one marked event, with \(R\ge0.70b\), \(|\ell|\le0.018b\) and instrumental errors at most \(10^{-5}\) per normalized coordinate. The direct-ray delay is below \(0.000231544b\). An oblique outward ray lowers the outward-leg frequency and raises the inward-leg frequency relative to the radial rays, so the observed contrasts give lower bounds after instrument allowance. Bounding the two arrival-time differences gives \(v_{\rm eff}<0.22702814\), while the radial endpoint speeds exceed \(0.22713039\) and \(0.22998542\). Every such interpretation of these reported centroids has an interior speed at least \(0.0001022\) below both endpoints.
+
+\subsection{Two sharp shell-clock ranges}
+For the near-saturated material \((0.999,0.001,1)\), both masses and the density and pressure at the endpoints are held fixed. On \([R_{\rm inner},R_{\rm outer}]=[0.72,0.98]\), integrate the extremal slopes in the article piecewise, using \(\rho=4\pi\sigma\). If \(s=c+dn\) on a piece starting at \(a\), then \(\rho(n)=\rho(a)+(n-a)[c+d(n+a)/2]\) and \(E=\rho/n\). Integrate \(B/[2n^{3/2}f\sqrt{B^2-f}]\) in increasing \(n\). The two extremal laws match both endpoint stresses, both traverse, and the original outside material can be attached at either endpoint. Directed quadrature gives \([2.92994778090,3.3107297504]\) for the allowed times, with endpoints rounded for display, and \(3.3104418735\) for the original law. The ratio of width to reference time is \(0.11502451456\). These are shell coordinate times measured by a difference of observed half-durations.
+
+A second comparison moves the inner endpoint to the actual turn at \(R_t\simeq0.71335514926\). Condition on the true endpoint slopes and turn radius in this numerical example. The common derivative \(Q_R(R_t)\simeq0.28085840735\) is strictly positive. On the final piece write \(R=R_t+z^2\) and factor \(Q(R)/(R-R_t)\) by divided differences of the piecewise material energy. Then \(\dd R/\sqrt Q=2\,\dd z/\sqrt{Q(R)/(R-R_t)}\). The resulting regular integral to \(R=0.98\) gives earliest half-duration \(3.4359103187\), actual \(3.87160638806\), and latest \(3.87189426495\). The article's existence test would treat the turn radius and nodal slopes as unknowns. Neither example estimates them from these two endpoint spectra.
+
+The unbounded alternative in the regular-cell theorem occurs with positive pressure. In launch-radius units take \(m=0\), \(M=0.1\), \(1\le n\le2\), and write \(\rho=4\pi\sigma\). Put \(\rho_{\rm ref}(n)=0.2n/[1+\sqrt{1-0.2\sqrt n}]-10^{-4}\). The first term is the static ceiling; the reference stays strictly below it, has positive enthalpy, and satisfies \(0<n\rho_{nn}<\rho_n\) throughout. With its endpoint densities and slopes held fixed, the upper extremal profile exceeds the ceiling by more than \(0.0004262\) at \(n=1.5\). Hence arbitrary finite inter-node flight times above the minimum are possible. This is a regular-cell witness; it assumes no external continuation to a turn.
+
+\paragraph{How two materials approach rest on the same cell.}
+In the notation of the article's dwell-time corollary, \(B(C)=\sqrt f\). Subtract its value from \(B(\rho)=\Delta n/\rho-\rho/(2\sqrt n)\) to obtain
+\[
+ Q=gK,\qquad K=\left(\frac{\Delta n}{\rho C}+\frac{1}{2\sqrt n}\right)(B+\sqrt f),\qquad
+ F=\frac{B}{2n^{3/2} f\sqrt K}.
+\]
+These positive continuous factors extend to \(g=0\). On the compact range \(a\le n\le b,\ \rho(a)\le\rho\le C(n)\), take \(F_{\min}\le F\le F_{\max}\) and \(L>0\) at least \(\|C''\|_\infty+\rho'(b)/a\). With \(\ell=\sqrt{d_0/L}\) and \(\delta\le d_0/2\), the corollary's explicit bounds are
+\[
+ 2F_{\min}\sqrt{2/L}\,\mathrm{arsinh}\!\left(\ell\sqrt{L/(2\delta)}\right)
+ \le \mathcal T \le (b-a)F_{\max}/\sqrt\delta .
+\]
+For the cell above both constructions fix \(\rho,\rho'\) at the two endpoints, hence also the pressures, boosts and endpoint line frequencies for a fixed carrier. Set \(d=d_0=10^{-4}\) and \(\eta=\delta/d\).
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=.73\linewidth]{figures/slowdown.pdf}
+\caption{Two regular crossings with the same masses, endpoint densities and pressures, and the same minimum shortfall \(\delta=d_0/32\). One density profile comes closest to rest at a single radius. The other attains exactly the same shortfall over \(1.4\le n\le1.6\). The common endpoint shortfall sets the vertical scale.}
+\label{fig:slowdown}
+\end{figure}
+
+Figure~\ref{fig:slowdown} shows the two shortfall profiles at the same \(\eta\). For the isolated minimum, put \(G=\rho_+-\rho_{\rm ref}\) using the upper density profile of article Eq.~(15), and let \(G_*=\max G>d\). The maximum lies on its constant-slope middle segment at the unique solution of \(C'(n_*)=\rho_+'(n_*)\); the derivative signs follow from \(C'>0\), \(C''>0\) and \((C'/n)'<0\). With \(\theta_*=d/G_*\), the causal mixture \(\rho=\rho_{\rm ref}+\theta_*(1-\eta)G\) has \(g(n_*)=d\eta\). For \(x=n-n_*\),
+\[
+ g=d\eta+\theta_*(1-\eta)x^2[C''(n_*)/2+O(x)] .
+\]
+Subtract the local integrand with constant amplitude \(F_* = F(n_*,C(n_*))\) and limiting quadratic coefficient \(A=\theta_* C''(n_*)/2\). The difference is bounded by a constant times \((|x|+\eta)/\sqrt{\eta+x^2}\) and has an integrable limit. Integrating the model and the regular remainder gives \(\mathcal T=(F_*/\sqrt A)\log(1/\eta)+\mathrm{const}+o(1)\), with \(F_*/\sqrt A\simeq4.6545893\). Halving \(\delta\) therefore adds asymptotically \(3.22631545\) to the exterior crossing time.
+
+For an extended slow region, set \(\rho=C-d+d(1-\eta)w\), where \(w=1\) on \([1.4,1.6]\). On each side take \(1-w=z^2(3-2z)\), with \(z\) equal to the distance to that band divided by \(0.4\). The value and slope match at each join. Directed interval bounds verify positive density and pressure and \(0<n\rho''<\rho'\) on each smooth piece over \(0\le\eta\le1\). Here \(g=d\eta\) on the entire central band. The integrand of \(\sqrt\eta\,\mathcal T\) is bounded by \(F_{\max}/\sqrt d\) and converges to zero off that band. Integration gives \(\sqrt\eta\,\mathcal T\to\int_{1.4}^{1.6} F(n,C(n))\,\dd n/\sqrt d\simeq1.906224798\). Halving \(\delta\) multiplies the time asymptotically by \(\sqrt2\). These are regular-cell exterior times, measurable as differences of paired half-durations when a returning branch is available. Comparing successive halvings requires independent control of the density shortfall. Neither construction assumes a complete orbit or tests perturbative stability.
+
+\subsection{Interpolation errors on a complete return}
+The complete synthetic direct-ray record spans \(8.24199553\) launch-radius time units, including both equal-radius endpoints and the turn. It extends farther than the finite five-pair data. At nominal spacing \(1/512\) the generator writes 4,220 cells, the last one partial. Each row records the cell end time, four frequencies at fractions \(0,1/3,2/3,1\), and a uniform error for their cubic interpolant. All six integers have scale \(10^{15}\). The absolute cell timestamp error is below \(7.28\times10^{-12}\). The forward interval Taylor integration brackets the material transitions explicitly. Regular cells use a fourth-derivative bound on the cubic remainder. On cells spanning a transition, the first derivative is continuous and a bound on the piecewise second derivative gives a second-order allowance. Rounding the samples, interpolating them and rounding the time enlarge the bounds. The largest regular interpolation component is below \(1.91\times10^{-11}\); the largest total cell error is below \(9.82\times10^{-7}\).
+
+\subsection{Registering and testing phase pairs}
+Integrate each cubic with weights \((1,3,3,1)/8\) times its width. The sum of widths times cell errors is below \(4.94\times10^{-9}\). Including endpoint timing gives a phase-error bound below \(4.96\times10^{-9}\). A positive lower frequency bound converts phase error to arrival-time uncertainty; neighboring cubic slopes transfer that uncertainty to frequency. Equal phase offsets give 47 pairs at half-grid fractions \(j/48,\ j=1,\ldots,47\). For integer strides \(k_{\rm step}=1,2,4,8,16\), test the triples \((j,j+k_{\rm step},j+2k_{\rm step})\) wherever they fit. The counts \(45+43+39+31+15=173\) give 346 signed causal tests. The inverse visits 669 mass-fraction boxes at stopping width \(5\times10^{-7}\). Scoring requires enclosure of both masses, the rest frequency and both withheld material states, and an interior-mass full width below 0.01. The actual width is below \(2.726\times10^{-5}\).
+
+\subsection{Testing candidate turn times after cropping}
+Discard the first \(\lfloor4220/17\rfloor\) and last \(\lfloor4220/41\rfloor\) cells, then reset the time origin. The crop endpoints no longer identify equal radii. Test a candidate center with at least 30\% phase on each side at offsets \(0,0.055,0.12,0.175,0.235,0.29\) of the total crop phase. Under constant \(H\), paired frequency products and paired means of accumulated \(\int F^2\dd U\) obey common cross-ratio constraints. 
+
+Numbering these offsets from 0 to 5, the tested quadruples are \(0245,0135,1245,0124,0134\). To see why, let \(z\) be optical phase offset from the true turn and let \(\mathcal A(z)\) be the mean of the two accumulated \(\int F^2\dd U\). Then \(\mathcal A'(z)=(F_+-F_-)/2=H V\), while \(R'(z)=V/H\). Thus \(\mathcal A=hR+\text{constant}\) and \(P=h(1-2M/R)\) is fractional linear in \(\mathcal A\). For each quadruple the cross-multiplied cross-ratio residual must enclose zero. Bisect the center fraction to width \(1.5\times10^{-5}\), excluding boxes with a residual separated from zero. Of 20,329 tested boxes, 4,244 survived. The two containing time intervals, rounded outwards, are \([4.06363,4.50405]\) and \([4.61340,4.66077]\). The withheld turn at \(4.34822329\) is inside the first. Neither interval certifies existence of a second physical orbit.
+
+A separate calculation assumes at most two material transitions and a prescribed third-derivative bound on the smooth background. Signed changes in second differences then constrain four transition windows and the common center. Scoring requires each signed event and the withheld turn to be enclosed.
+
+\subsection{How accurately must opposite-leg radii match?}
+Let \(x=r_*(R)\) and allow \(|x_i^+-x_i^-|\le h\) between the two emission events assigned to tag \(i\). We fix \(M=0.25b\) and the twelve \emph{ideal} arrival times and frequencies of the three-pair reference shell. These ideal values differ from the rounded receiver file by less than \(4.52\times10^{-14}\) in each normalized coordinate. At each of \(m=m_0\pm10^{-4}b\), a causal shell reproduces all twelve ideal values with \(\max_i|x_i^+-x_i^-|<2.347\times10^{-6}b\). Thus the compatible masses span at least \(2\times10^{-4}b\) at that permitted mismatch. Table~1 of the article holds the two radii equal and varies measurement errors instead.
+
+Each rival has one common rebound, with constant carrier and two material switches between the limiting slopes. In addition to the six event radii it can vary its carrier, its two switch radii, its density and enthalpy at the outer switch, and its turn-time origin. At each prescribed \(m\) a twelve-dimensional interval Newton test in Krawczyk form encloses a solution for these twelve variables. Both contraction norms are below \(0.00028\). The calculation verifies regular propagation from one simple inner turn to all six events.
+
+At the reference, the same twelve-variable Jacobian is invertible. The forward map is continuously differentiable when a mark crosses a moving material join: density and its radial derivative match there, so differentiating the matching condition along the join also matches the fixed-radius parameter derivatives. The endpoint terms of adjoining flight integrals cancel, and factoring the simple turn regularizes the integral there. The implicit-function theorem therefore preserves all twelve readings as \(m\) varies. Every \(|\dd(x_i^+-x_i^-)/\dd m|\) at the reference is below \(1/42\). By continuity all masses \(|m-m_0|\le42h\) occur for sufficiently small \(h>0\), giving a compatible width of at least \(84h\). The onset of this local bound is unspecified. The two finite rivals above have separate existence certificates.
+
+A weaker inference survives larger radial mismatch. Use the first two tags, direct radial photons, \(R\ge0.70b\), \(h=6\times10^{-5}b\) and total error \(1.0002\times10^{-8}\) per normalized reading. Write \(y=\operatorname{atanh} v\). The log frequency ratio bounds \(y_i^-+y_i^+\) in \([L_i,U_i]\) after allowing the reading errors and \(h/(2R_{\min})\) for the lapse difference, since \(\dd\log\sqrt f/\dd x=M/R^2\). Both observed legs order the two tags from inner to outer, and \(L_2>U_1\) rules out nonincreasing speed.
+
+For nondecreasing speed the later inner mark has \(v\ge v_h=\tanh(L_1/2)\). On the inward and outward intervals \(I,O\), the positive arrival spacings \(A,B_o\) integrate \(1/v+1,1/v-1\), respectively. Both \(A_{\min}/(1/v_h+1)\) and \(B_{o,\min}/(1/v_h-1)\) exceed \(h\), so both outer marks lie beyond both inner marks. Thus \(v\ge v_l=\tanh(L_1-U_2/2)>0\) on \(I\cup O\), and \(v\ge v_h\) on \(I\cap O\). With \(k=(1-v_h)/(1+v_h)\) and \(|O\setminus I|\le2h\), this would give \(B_o-kA\le2h(1/v_l-1)\). The measured lower bound exceeds that upper bound by more than \(5.88\times10^{-5}b\). Hence speed is nonmonotone on the traversed intervals. The test establishes neither the depth of the speed variation nor an optimal tolerance for pairing.
+
+\subsection{Equal radii from resolved surface flashes}
+An instantaneous, uniform-frequency spherical flash at radius \(R\) gives one line frequency on each direct arrival ring. Put \(z=\ell^2\) for squared impact parameter and let \(D\) denote the arrival delay after the central ray. The angular transfer and the null travel time in article Sec.~2 give
+\[
+ J(z)=\frac{B-V\sqrt{1-fz/R^2}}{Hf},\qquad
+ D(z)=\int_R^\infty \frac{(1-zf(r)/r^2)^{-1/2}-1}{f(r)}\,\dd r .
+\]
+Since \(D_z(0)=1/(2R)>0\), \(J(D)\) has a one-sided expansion at the observable onset of the isolated direct image. With \(S=V/(HR)\ne0\) and \(X=(J-J(0))/S\), the frequency law gives \(z=2RX-fX^2\). Expansion of the integral, uniformly dominated near zero by a constant times \(r^{-2}\), gives
+\[
+ D=X+\frac{g}{4}X^2+\left(\frac{g}{12R}-\frac{g^2}{14}\right)X^3+O(X^4),\qquad g=M/R^2 .
+\]
+Series inversion yields the article's derivative ratios. Given \(R,M\), the positive carrier is \(H=[fJ(0)^2+2R J(0)S]^{-1/2}\) and \(V=HRS\). The ratio defining \(g\) requires only one uniform carrier per flash and a common clock for comparison. A static surface has a constant line track. A flat exterior gives \(g=0\) at every radius. A single flash measures only the exterior geometry and its emitting surface state.
+
+\paragraph{Finite measurements.}
+On the three-pair rebound we generated flashes at \(R/b=0.84,0.88,0.98\) on each leg, with their actual radial arrival epochs. Direct rays fill \(0\le\ell/R\le0.45\). The full arrival spread is less than \(0.118b\) for any one flash and the smallest onset separation is greater than \(0.326b\), so one receiver can distinguish all six in time. For each flash the file reports only \((U,J)\) at onset and at three successive reciprocal-frequency increments of magnitude \(0.0025\). The six packets are shuffled. The inverse uses neither their physical parameters nor any supplied pairing or derivative.
+
+Let \(u=2M/R\), \(A=|V|/H\), \(y=(1-\cos\theta_\gamma)/(1-u)\). The data step corresponds to \(q=0.0025/A\); the exact curve satisfies \(|J-J(0)|=Ay\), \(D/R=W(y,u)\) and \(z/R^2=2y-(1-u)y^2\). The declared search ranges in the experiment's units are \(0.7\le R/b\le1.1\), \(0.25\le u\le0.85\) and \(0.05\le A\le0.25\). The generator uses directed quadrature of the exact ray integral. The independent expansion used by the inverse has rational polynomial coefficients in \(u\) through order 32. On \(|y|=0.4\), \(|z/R^2|\le0.96\), and the absolute series of the integral is bounded by its flat-space majorant \(1-\sqrt{1-0.96}<1\). Cauchy's estimate bounds the omitted tail at each of the three levels. The receiver errors in both coordinates are carried through the first, second and third time differences. Dividing by the first difference removes \(R\). Interval subdivision over \(q,u\) retains a cover of every admissible solution; the first time increment then bounds \(R\), and hence \(M\) and \(g\).
+
+\paragraph{How many exact levels determine the exterior?}
+Set \(W_j=W(jq,u)\), \(W_0=0\), and let \(\Delta^k W_0\) be the \(k\)-th forward difference in the level number \(j\). The measured delays are \(R W_j\). Their ratios
+\[
+ \phi=\frac{\Delta^2 W_0}{W_1},\qquad
+ \psi=\frac{\Delta^3 W_0}{W_1}
+\]
+are independent of \(R\). Write \(\mathcal D=\phi_u\psi_q-\phi_q\psi_u\) and \(L=(W_1)_q\phi_u-(W_1)_u\phi_q\). For \(0<u<1,\ 0<q\le0.05\), all four levels are on the regular outward branch when populated, since \(0\le z/R^2\le2(3q)\le0.3\). The attached directed certificate gives
+\[
+ \frac{\phi_u}{q}>0.248,\quad \frac{\phi_q}{u}>0.249,\quad
+ \frac{\mathcal D}{u q^2}>0.0582,\quad \frac{L}{q}>0.249 .
+\]
+In flat space \(W(y,0)=y\), so every coefficient of order two or higher vanishes at \(u=0\). Dividing the higher differences by these known powers gives analytic functions \(\phi/(uq)\) and \(\psi/(uq^2)\) up to the limiting faces. The certificate uses 256 rectangles covering the closed domain. For Taylor order 32 it bounds coefficient and derivative tails by Cauchy's estimate on \(|y|=0.34\) and complex compactness disks of radius \(1/8\) about the real interval. The finite-error priors on \(R,u\) above are unnecessary for this exact result. Along a fixed \(\phi\) the permissible \(q\)'s form an interval because \(\phi\) increases in both variables. Its unique \(u(q)\) decreases, and \(\dd\psi/\dd q=\mathcal D/\phi_u>0\). Thus the two ratios determine \(q,u\) whenever the readings are compatible. The first delay gives \(R=D_1/W_1\), with \(D_1\) the observed delay at the first level after onset, and \(M=uR/2\). If \(\alpha=\operatorname{sgn}(J_1-J_0)|\Delta J|/q\), the onset then gives \(H=(fJ_0^2+2J_0\alpha)^{-1/2}\), \(V=H\alpha\).
+
+With only the first three levels, \(\phi\) remains fixed while \(q\) may vary near any compatible state with \(0<q<0.05\) and a positive finite carrier. Since \(L>0\), \(W_1\) increases along this level curve while \(R=D_1/W_1\) and \(M=uR/2\) decrease. The same onset formula gives a positive carrier nearby. Thus these single-flash exterior states give exactly the same three readings.
+
+\paragraph{What survives receiver errors.}
+With total errors \((e_U/b,e_J)=(10^{-10},10^{-12})\), each single-flash enclosure has width below \(0.00166b\) in radius and \(0.00096b\) in exterior mass. For the expanding outer flash the enclosures are \(0.9794941<R/b<0.9805066\) and \(0.2497370<M/b<0.2502634\). Bounding \(g=u/(2R)\) from separate geometry intervals leaves two possible assignments at \((10^{-7},10^{-9})\). A direct spectral bound uses the first two coefficients \(c_1=Rq\) and \(c_2=Ru q^2/8\) of the arrival delay in level number. The verifier corrects cubic interpolation at the four levels for the enclosed terms of degree four and higher, giving \(g=4c_2/c_1^2\). At \((10^{-10},10^{-12})\), \((10^{-8},10^{-10})\) and \((10^{-7},10^{-9})\) only three of nine opposite-leg links have overlapping direct \(g\) intervals. They specify one assignment if each sampled radius emitted once on each leg.
+
+The added angular tracks also test the two fixed-exterior-mass shells in Sec.~2.12 whose central rays give all twelve ideal readings. The radial onset associates each rival event with its observed packet. At the finest errors all eighteen subsequent level times exclude each rival. At \((10^{-7},10^{-9})\) three crossings still exclude each rival. At \((10^{-6},10^{-8})\) no individual crossing excludes either in this test. These comparisons concern the two specified shells.
+
+\paragraph{A competing spectral boundary.}
+If emission continues, the earliest emission slice contributes its angular track while the central ray from subsequent slices traces a different boundary when the emission fills the intervening range and the slopes differ. Following this latter track at \(R=0.91b\) on the same shell gives apparent values of \(-2J''/J'\) of \(3.1490/b\) on contraction and \(10.0826/b\) on expansion; the true \(M/R^2\) is \(0.301896/b\). The inference requires the initial angular track to be identified. Finite exposure, intrinsic width, opacity and foreground emission can obscure it. A pulse centroid alone supplies neither its slope nor its curvature.
+
+\subsection{What the flash records determine without exact radius pairs}
+Let the six emission radii be separate unknowns and assume one exterior mass \(M\) and one uniform carrier \(H\) common to all six flashes. For each packet, correct the finite-level interpolation as in Sec.~2.13 to enclose the signed initial slope \(S\), the ratio \(g=M/R^2\) and the onset \(J_0\). Substitution of \(R=\sqrt{M/g}\) into the onset relation gives
+\[
+ h=J_0^2+2\mu J_0(S/\sqrt g-J_0\sqrt g),\qquad
+ h=H^{-2},\quad\mu=\sqrt M .
+\]
+The six measured constraints bound a common \((\mu,h)\) and each separate \(R\). Times and line frequencies refer to identified points on the angular track and its central onset, with any centroid bias included in the stated error budgets. On each leg take the two inner flashes in their measured radius order. From the radial onset \(U=t-r_*\), the elapsed exterior time is \(|\Delta U+\Delta r_*|\). The mean speed is \(|\Delta r_*|/|\Delta U+\Delta r_*|\) and the speed at either endpoint is \(|h-fJ_0^2|/(h+fJ_0^2)\). At \((e_U/b,e_J)=(10^{-10},10^{-12})\), an intermediate speed lies more than \(0.000695c\) below both endpoints and more than \(0.00355c\) below the outer endpoint on each leg. This uses the finite search bounds of Sec.~2.13. Each leg uses its own recovered radii.
+
+At each of the three flash error budgets, two further shells fit both the same twelve ideal radial readings and all 24 measured \((U,J)\) pairs in the six packets. Each has one returning orbit, one causal surface law and one common carrier. All three apparent pairs have nonzero radius mismatch. A directed interval root test first establishes each radial solution at its prescribed interior mass. The direct-ray delay then bounds the angular readings over the whole solution enclosure. For error pairs \((10^{-10},10^{-12})\), \((10^{-8},10^{-10})\) and \((10^{-7},10^{-9})\), the resulting lower bounds on the compatible interior-mass diameter are \(2.5\times10^{-8}b\), \(2.5\times10^{-6}b\) and \(2.5\times10^{-5}b\), respectively. Exact values of the diameter remain open in this experiment.
+
+At the finest errors the data also give a conservative outer mass bound. Order the three outward marks by their disjoint inferred radii. For each trial \(0\le m<M\), their radial onsets and the shared \(M,H\) assign junction densities. On each interval convexity in \(n=R^{-2}\) bounds the density above by its \(n\)-linear chord, and concavity in \(n^2\) bounds it below by its \(n^2\)-linear chord. The exterior crossing time increases with density on the regular branch. Subtracting the same \(\Delta r_*\) gives corresponding bounds on the measured retarded-time difference. Interval integration includes the optical uncertainties throughout 130 lower-tail and 34 upper-tail mass intervals. The measured inner flight exceeds its upper clock bound for every \(m/b\le0.174\). The measured outer flight falls below its lower clock bound for every \(m/b\ge0.178\) up to the exterior mass. Thus \(0.174<m/b<0.178\) is necessary for every admissible law. The fine-error witnesses above give a lower bound \(2.5\times10^{-8}b\) on the diameter within this enclosure.
+
+\section{Interior ambiguity with complete and incomplete data}
+\subsection{Five pairs and a complete-waveform witness}
+In the near-saturated example the three reference slopes are \(0.999,0.001,1\). Three distinct results concern the same generating shell. The five-pair finite record gives the necessary outer interval \([0.1764831,0.1777077]\) for \(m\). The pairs stop at \(R=0.84\) and miss the exactly stiff inner interval. Nodal values of \(B\) alone do not measure \(B_{RR}\) on that interval. A second calculation fixes \(M,H,B(R)\), raises \(\Delta\) by \(5\times10^{-6}\), and covers each of the three material pieces with 200 interval cells. Every one-sided squared sound speed of this alternative lies strictly between \(0.0009930\) and \(0.999988\). The physical alternative and the reference have identical complete waveforms and both masses lie in the finite-record enclosure.
+
+\subsection{The mass interval for the exact motion}
+The third calculation evaluates the entire piecewise causal bracket for the same exact motion. The inner piece is exactly stiff, so all \(m>m_{\rm ref}\) are excluded. For a trial decrease \(m_{\rm ref}-m>0\), the code differences the rationalized junction-root expressions at fixed observed boost to avoid subtraction at small \(m_{\rm ref}-m\). 
+
+With \(m_{\rm ref}-m=0.000736632370\) it verifies positive pressure and strict causal margins on \([0.71,0.84]\), \([0.84,0.88]\) and \([0.88,1]\) using 64, 1,496 and 64 accepted outward-rounded panels. The enclosed band contains the actual return because \(Q(0.71)<0\) and \(Q(0.72)>0\). The same panels cover the entire thin slab between the two trial offsets. All other tests are strict there and the soft-piece slope increases with radius, attaining its one-sided minimum at \(0.84\). For \(m_{\rm ref}-m=0.000736632373\) that soft-side slope is already below zero, approximately \(-2.45\times10^{-12}\); continuity makes the violation persist on an open interval. The interval property proves containment of every intermediate mass down to the feasible trial and exclusion beyond the infeasible trial. Thus the width is in \((0.000736632370,0.000736632373)\), with exact upper mass \(m_{\rm ref}\). The post-impact states have common radial motion, timing and line frequency. Prior preparation is unconstrained. The code evaluates the nonlinear cuts on each smooth piece, including the one-sided limits; the input is the exact \(B\) with its first two radial derivatives. For any admissible mass, common \(M,H,B\) fix velocities, frequencies and relative arrival times along the covered path. A partial band alone cannot fix a travel time across unobserved radii.
+
+The mass-sensitivity formula in the article appendix explains the asymmetric response near the reference gap. At the reference gap, the minimum of \((1-\cs)/[-\partial_\Delta\cs]\) is zero on the inner stiff piece, so there is no room to decrease \(\Delta\) or increase \(m\). For increasing \(\Delta\) the linear estimate instead uses the minimum of \(\cs/[-\partial_\Delta\cs]\), evaluated over both sides of all joins. The quoted positive width comes from the exact cuts. The code and transcript for this focused check are separate from the 94-step replay.
+
+\subsection{Exact aliases with a drifting line}
+Holding tortoise displacement, \(C=B/\sqrt f\) and \(H^2 f\) fixed preserves both paired frequencies and both flight times throughout a return. A sampled linear program identified parameter directions that could move all three pieces into the causal interval. For the fixed-launch-radius family, \(b'=b\) and \(m'-m=(11/20)(M-M')\). Subdivision over radius and exterior mass decreases \(0\le M-M'\le0.001\) then verifies that the sound-speed derivative points inward on all three pieces, the roots stay positive, and pressure is positive. The 1,724 accepted cells bound \(\lvert\dd\log H'/\dd M'\rvert<2.548\) along this family at fixed reference radius. A permitted log deviation \(0<\epsilon_{\rm drift}\le0.002548\) therefore admits at least the mass differences \(\epsilon_{\rm drift}/2.548\) in \(M\) and \(0.55\epsilon_{\rm drift}/2.548\) in \(m\) on the complete record, even with the launch radius known.
+
+\subsection{Five-pair outer bounds with bounded drift}
+A separate five-pair calculation allows \(\lvert\log(H_i/H_0)\rvert\le\epsilon_{\rm drift}\) about an unknown common \(H_0\). It withholds the radii, including the launch radius. Each standardized frequency is enclosed by increasing the original frequency error \(e_F=2\times10^{-12}\) by \([\exp(\epsilon_{\rm drift})-1](F_{\max}+e_F)\), using the largest input line frequency. The absolute timestamp error stays \(2\times10^{-12}\). Apply the common-carrier optical calibration and the chord tests to these enlarged boxes with mass-fraction stopping width \(30\epsilon_{\rm drift}\). Table~\ref{tab:drift} gives the resulting outer widths.
+
+\begin{table}[htbp]\centering
+\caption{Upper bounds on full mass widths for five registered pairs with an unknown common line standard and bounded logarithmic drift. Widths are in units of the launch radius, which the inverse does not know.}
+\label{tab:drift}
+\begin{tabular}{@{}ccc@{}}\toprule
+Log-drift budget & Upper full width for \(M\) & Upper full width for \(m\)\\\midrule
+\(10^{-9}\)&\(1.88\times10^{-6}\)&\(2.17\times10^{-5}\)\\
+\(10^{-8}\)&\(1.87\times10^{-5}\)&\(2.17\times10^{-4}\)\\
+\(10^{-7}\)&\(1.87\times10^{-4}\)&\(2.21\times10^{-3}\)\\\bottomrule
+\end{tabular}\end{table}
+
+These widths allow every configuration compatible with the stated finite data and model assumptions. They include finite-sampling and interval overestimation and do not measure the diameter of the complete-waveform family.
+\section{Calibration with a known launch state}\label{app:carrier}
+An independently measured launch state can calibrate a reversible emission line. Suppose a continuous registered trace includes a known \(b\) with known material energy \(E_b\) and \(u=2p_b/\sigma_b\), as in the prepared encounter. Use the same \(X(R)\), with \(\dd X/\dd R=1/f\), and set \(Z=\sqrt{1-2M/b}\). At launch \(B_R(b)=C_b[M/b^2+(\partial_X\log C)_b]/Z\), while differentiating Eq.~\eqref{eq:base} gives \(B_R=uB/b+(u+1/2)E_b/b^2\). Thus
+\begin{equation}
+ (1+2u)\left[Z^2+\frac{E_b Z}{b C_b}\right]=1+2b(\partial_X\log C)_b,\qquad
+ m=M-E_b[Z C_b+E_b/(2b)] . \label{eq:prepared}
+\end{equation}
+Here the subscript \(b\) denotes evaluation at \(X(b)\). For \(1+2u\ne0\), the function \(Z^2+[E_b/(bC_b)]Z\) increases from zero on \(Z>0\). Thus there is one positive root precisely when \([1+2b(\partial_X\log C)_b]/(1+2u)>0\). Requiring \(0<Z<1\) gives
+\[
+0<\frac{1+2b(\partial_X\log C)_b}{1+2u}<1+\frac{E_b}{bC_b},
+\]
+along with the interior mass and branch checks. If \(1+2u=0\), this equation alone cannot fix \(Z\). From \(M=b(1-Z^2)/2\), integrate \(\dd R/\dd X=f\), then recover \(H=\sqrt{P/f}\), \(E\) and \(p\). The synthetic test uses \(\delta=0.168,\ b=1\) and \(H(R)=1.1+0.18\sin[14(R-0.71)]+0.3(1-R)\). The line changes with radius and reverses its trend within the measured band. Its form is withheld. The 26,497 samples include an identified turn and equal-radius endpoints. The piecewise linear frequency interpolant has absolute error below \(1.160\times10^{-8}\) in the fixed receiver frequency unit and absolute timestamp error below \(9.55\times10^{-16}\) in launch-radius time units. The inverse also uses \(m_0=0.01,\ M_0=0.1\), \(\delta\in[0.15,0.19]\) and \(\xi^{-2}\in[0.8,1.2]\) to bound curvature. Seven launch-side phase offsets from \(0.0005\) to \(0.03\) give secants of \(\log C\) against \(X\). Each slope is enlarged by \(\sup|\partial_X^2\log C|\,\Delta X/2\) before intersection. Independent proper-time trajectories verify enclosure of both masses and all four requested states, and the recovered rest-frequency intervals for the first and last states are disjoint. The full mass widths are \(0.00150\) and \(0.00132\) for \(m\) and \(M\), respectively. This derivative-based reconstruction pays for its extra freedom through independently calibrated material data. An emitter with different intrinsic frequencies at the same radius on the two legs also invalidates the phase symmetry.
+
+\section{A bound from a prepared first-passage clock}\label{sec:dwell}
+Use the static launch state of the main article at \(b=1\), with \(m_0=0.01,\ M_0=0.1\), but change the incident dust energy. With \(Z_{-,0}=\sqrt{1-2m_0/b}\), \(Z_{+,0}=\sqrt{1-2M_0/b}\), the static energy and pressure satisfy \(E_b=b(Z_{-,0}-Z_{+,0})\) and \(p_b/\sigma_b=(1/(Z_{-,0}Z_{+,0})-1)/4\). The main article gives the post-crossing masses in terms of \(\delta\) and \(\xi\). For \(b=1\) and \(u=2p_b/\sigma_b\), the everywhere stiff material has \(E_{\rm stiff}=(E_b/4)[(2-u)(R/b)^2+(2+u)(b/R)^2]\). Tune the source to its first nondegenerate double zero of \(Q_{\rm stiff}\) at \(r_s\), where \(Q_{\rm stiff}\simeq\lambda_s^2(R-r_s)^2\). The common preparation and the comparison band must maintain the ordinary roots, positive enthalpy and separation from the dust to a fixed marker \(R_d<r_s\). For the exactly stiff material the marker is never reached. For a softened approach, the observable is the first inward crossing time from launch, or its absence through a stated time.
+
+Use \(\ell=2\log(1/R)\) and define \(J(\ell)=\int_0^\ell[1-\cs(v)]\,\dd v\), with \(J=J(\ell_s)\) and \(\ell_s=2\log(1/r_s)\). Equation~\eqref{eq:base} gives \((\sigma+p)/(\sigma+p)_{\rm stiff}=\exp[-J(\ell)]\). At fixed total \(J\), cumulative softness on the approach is minimized at every radius by delaying it as far as causality permits. The pointwise lower bound \(J(\ell)\ge\max(0,J-\ell_s+\ell)\) for \(0\le\ell\le\ell_s\) follows from \(0\le J'\le1\). It is attained by taking \(\cs=1\) to \(r_s e^{J/2}\), then zero down to \(r_s\), and then one to the marker. The continuation keeps the cumulative softness at its smallest possible value below the saddle. This maximizes \(\sigma+p\), accumulated density and \(E\) pointwise. Since \(\partial_E Q^{-1/2}=DB/(E Q^{3/2})>0\) on the ordinary traversing branch, that profile maximizes the transit proper time \(T_{\max}(J)\). The possible totals satisfy \(0\le J\le\ell_s\). For \(J_2>J_1\), the delayed cumulative profiles \(J_i^*(\ell)=\max(0,J_i-\ell_s+\ell)\) on approach and \(J_i^*=J_i\) below the saddle obey \(J_2^*\ge J_1^*\), strictly on an interval of positive length. The larger deficit gives smaller enthalpy there and smaller integrated density and \(E\) afterwards, at common initial data. The positive energy derivative of the transit integrand yields \(T_{\max}(J_2)<T_{\max}(J_1)\) whenever both extremizers traverse the admissible branch. For the inward light clock \(\dd U/\dd(-R)=(B/\sqrt Q+1)/f\), and \(\partial_Q(B/\sqrt Q)=-f/(2B Q^{3/2})<0\) at fixed \(f>0\), giving the same order for a fixed source. Thus a proper-time wait \(T_{\rm wait}\) bounds \(J\) sharply through \(T_{\max}(J)\ge T_{\rm wait}\) wherever the extremizer is admissible. An uncertain source can also have a range with no finite crossing. For the exactly tuned source and \(J>0\) the energy falls strictly below \(E_{\rm stiff}\) at the double root and opens the inward passage. At \(J=0\) the ideal shell asymptotes to \(r_s\). A short soft layer can have arbitrarily small \(J\) while its local \(\cs\) is zero.
+
+Near \(J=0\) write \(\Delta R=r_s(e^{J/2}-1)\) for the radial width of the soft layer. On the outer side the stiff integral contributes \(\lambda_s^{-1}\log(b/\Delta R)+O(1)\). Inside the saddle, with \(x=r_s-R\), the softened stiff continuation has \(E_{\rm stiff}-E=O(\Delta R\,x+(\Delta R)^2)\). Across the soft strip of width \(\Delta R\) the time is bounded after rescaling. Integration from \(x\) of order \(\Delta R\) to a fixed inner collar gives a second logarithm of the same coefficient. Thus \(T_{\max}(J)=(2/\lambda_s)\log(1/J)+O(1)\). The factor two counts the resolved sides of the saddle. Computing the finite part for these specific endpoints gives a numerical prefactor of about \(0.8546\) multiplying \(e^{-\lambda_s T_{\rm wait}/2}\) in the large-\(T_{\rm wait}\) softness cap (calculation \texttt{coefficient} in the archive).
+For \(\xi=1,\delta_c=0.170065305916389,\ r_s=0.655067071110,\ R_d=0.62\) and \(\lambda_s\simeq1.55703\), proper-time waits \(10,15,20\) bound \(J\) by \(3.581\times10^{-4},7.250\times10^{-6},1.478\times10^{-7}\), respectively. Independent direct quadrature and 216 smooth-control flights check the extremal timing on the benchmark. Perturbing the incident \(\delta\) by up to \(10^{-6}\) at fixed \(\xi\) leaves an infinite-wait ambiguity of about \(0.003717\). For two pulses emitted at launch and first passage, the observer at infinity measures the retarded-time difference \(\Delta U=\int (B-V)\,\dd\tau/f\). At \(\Delta U=20\) the bound is \(0.001321\) at the exact source, while allowing \(\delta\) and \(\xi^{-2}\) errors of \(10^{-6}\) and \(10^{-5}\) increases it to \(0.003865\). The corresponding infinite-wait floor with both source uncertainties is approximately \(0.003795\). Thus \(0.003717\) uses impact uncertainty alone in the infinite-wait limit, \(0.003865\) uses both uncertainties at the finite receiver wait of 20, and \(0.003795\) uses both in the infinite-wait limit. The source-error calculation verifies the joint corner and optical monotonicity on its tested interval \(J\le0.06\). Figure~\ref{fig:dwell} separates the clock and source effects. Dwell alone gives neither a pointwise pressure law nor an interior-mass measurement.
+\begin{figure}[tb]\centering
+\includegraphics[width=.75\linewidth]{figures/dwell.pdf}
+\caption{Upper bounds on the softness integral for a marker below the prepared saddle. Circles and triangles use the same exact source timed on the material and receiver clocks, respectively. Squares keep the receiver clock and allow the source uncertainties in the text. The dotted line marks the limiting bound for that uncertain source, approximately \(0.003795\).}
+\label{fig:dwell}\end{figure}
+
+\section{Five pairs on a shell under tension}
+The curvature proof of the five-pair result also permits negative pressure with positive enthalpy. In units of the outer sampled radius, take \(M=0.002\), \(m=0.0004\) and the scaled density and pressure \(\rho=4\pi\sigma=0.0016\), \(\pi_s=4\pi p=-0.9994\rho\) at \(R=1\). Keep \(\pi_s\) constant down to \(R=0.8\), then set \(\dd\pi_s/\dd\rho=1\) on the inner piece. The first law fixes both curves. The radii \(1,0.9,0.8\) and \(0.8,0.775,0.75\) form the two exact triples. All five have \(-1<p/\sigma<-0.9987\). Directed bounds enclose a simple turn at \(R\simeq0.01315879243>2M\) and verify the positive ordinary boost and the traversed leg back to launch. The auxiliary curve with \(\Delta=0.0001\) has \(A+3D<0\) at \(R=1\); the strict chord argument in the article remains applicable there. This calculation exhibits the reference material and orbit. It makes no claim about angular perturbations or measurements at finite precision.
+
+\section{A material interpretation of the synthetic plateau}
+In these units put \(\rho=4\pi\sigma,\ \pi_s=4\pi p\), and let \(n_1=0.88^{-2},\,n_2=0.84^{-2}\) denote the ends of the constant-pressure segment. The plateau has \(\pi_* \simeq0.03600223\) and \(\mu_*=\rho_n(n_1)\simeq0.12733999\). Two surface phases with
+\[
+ \rho_i(n)=\mu_* n_i/2-\pi_*+\frac{\mu_*}{2n_i}n^2,\qquad i=1,2 ,
+\]
+share the supporting tangent \(\mu_*n-\pi_*\) at \(n_i\). If total number and area are additive, equilibration is rapid, and interphase line energy is negligible, an area fraction \((n-n_1)/(n_2-n_1)\) of the second phase realizes the tangent between the endpoints. Both pure phases in this construction have \(\cs=1\). An extremal bulk equation of state with a constant-pressure segment followed at higher density by \(\dd p/\dd\epsilon_{\rm bulk}=1\) also appears in the minimum-period rotating-star problem of Koranda, Stergioulas and Friedman (Sec.~3, Eqs.~(1)--(2) of the work cited in the primary article). Here these slopes are limiting responses of a two-dimensional material; no microscopic realization of exact luminal stiffness on a finite interval is assumed. This common-tangent construction explains how a mixture can have constant pressure while each constituent is stiff. The optical law does not determine particle number normalization, phase composition or equilibration kinetics.
+
+\section{Finding and checking the numerical evidence}
+The archive file \texttt{CLAIM-MAP.md} identifies each experiment by human-readable question, exact command profile and step name, input, acceptance criterion and saved output. Run \texttt{python reproduce.py all NEW-DIRECTORY} for the 94 original steps, or select one profile from Table~\ref{tab:profiles}. Each step requires a successful exit and an explicit pass marker. Machine-file field \texttt{tags} means identified emission pairs here; a fixture is a synthetic preparation. \texttt{expected/run.json} contains the profile, numerical-library versions and transcript hashes. Some checks share the physical formula code. The proper-time trajectory comparison uses a different evolution variable from the forward radius quadrature.
+
+\begin{table}[htbp]\centering
+\caption{Reproduction profiles, their measurement or source assumptions, and selected step names used by the archived runner.}
+\label{tab:profiles}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.15\linewidth}>{\raggedright\arraybackslash}p{.43\linewidth}>{\raggedright\arraybackslash}p{.32\linewidth}@{}}\toprule
+Profile & Measurement or input assumptions & Representative steps\\\midrule
+\texttt{causal}&Five/six known pairs, entire receiver trace, or controlled change of the emitter&\texttt{five\_joint}, \texttt{six\_gap}, \texttt{full\_receiver\_inverse}\\
+\texttt{reflection}&Calibrated launch state, resolved receiver directions or a specified emission clock&\texttt{variable\_inverse}, \texttt{variable\_score}\\
+\texttt{clocks}&First arrival at a known marker with a prepared source&\texttt{caps}, \texttt{impact}, \texttt{remote\_uncertain}\\
+\texttt{line}&Controls for calibrated-line recovery, scale and pressure ambiguities&\texttt{finite\_score}, \texttt{scale\_alias}\\
+\texttt{tags}&Controls on sampled densities and pressure trends, with separate source assumptions&\texttt{sparse\_score}, \texttt{sparse\_noise}\\\bottomrule
+\end{tabular}\end{table}
+
+The following additional calculations run separately from those profiles. From the top of the reproduction archive use
+\begin{quote}\small\ttfamily
+python src/smooth\_contacts.py\\
+python src/complete\_mass\_bracket.py\\
+python src/finite\_node\_certificate.py\\
+python src/four\_pair\_forward.py NEW-DIRECTORY\\
+python src/four\_pair\_inverse.py data/four-pair-optical.json\\
+python src/tension\_witness.py\\
+python src/flight\_envelope\_certificate.py\\
+python src/simple\_turn\_clock.py\\
+python src/three\_pair\_bounds.py data/three-pair-optical.json\\
+python src/imperfect\_three.py NEW-DIRECTORY\\
+python src/four\_pair\_switch.py NEW-DIRECTORY\\
+python src/switch\_placement.py data/four-switch/exact.json\\
+python src/conditional\_switch\_radius.py data/four-switch/exact.json\\
+python src/finite\_aperture.py data/four-pair-optical.json\\
+python src/unbounded\_clock\_case.py\\
+python src/clock\_material\_stability.py data/three-pair-optical.json\\
+python src/finite\_noise\_mass\_witness.py data/three-pair-optical.json \textbackslash{}\\*
+\hspace*{1em}data/finite-noise-witnesses.json\\
+python src/correlated\_clock\_cuts.py data/three-pair-optical.json\\
+python src/sharp\_mass\_interval.py data/three-pair-optical.json \textbackslash{}\\*
+\hspace*{1em}data/sharp\_centers.json data/sharp\_paths.json\\
+python src/dwell\_order\_certificate.py\\
+python src/registration\_error.py data/three-pair-optical.json \textbackslash{}\\*
+\hspace*{1em}data/registration-centers.json\\
+python src/flash\_forward.py NEW-DIRECTORY\\
+python src/flash\_packet.py data/flash-packets.json\\
+python src/unregistered\_tracks.py data/flash-packets.json \textbackslash\\*
+\hspace*{1em}data/flash-small-rivals.json\\
+python src/unregistered\_mass\_bound.py data/flash-packets.json
+\end{quote}
+The isolated-contact example uses floating-point integration. Directed arithmetic certifies the complete-motion mass bracket and the four-node density shortfall. The latter uses exact radii and boosts from the generator. Separate commands regenerate the four-pair receiver file and use it to exclude trial masses. Other checks cover contact under tension, the regular and simple-turn clock ranges, and unbounded flight times. The three-pair tests use the supplied observations to bound mass and intermediate pressures. The sharp-interval verifier checks physical shells at both extremes, both global exclusions and the paths filling every intermediate mass. The perturbed records and four-pair off-switch examples assess sampling, switch placement and radius. The aperture and dwell commands test the finite cone, the two-pair interior speed dip and the two rates at equal minimum density shortfall. The registration check verifies two unequal-radius rivals, the local family at fixed exterior mass and the four-pulse speed test. The flash commands generate six isolated frequency tracks and bound their emission geometry and possible pairings. Saved outputs are in \texttt{expected/}. The archive contains the full inputs, command guide, original scores and retained transcripts.
+
+\paragraph{Adverse and incomplete checks.}
+The historical all-attempt ledger records 225 successful executions, 36 nonzero executions and one resource hold. These are attempts, including retries of the same calculation. The initial two five-pair preparations failed their reflected-trajectory acceptance checks. The reported \(\delta=0.15\) preparation passed. A first variable-geometry proof failed on an interval denominator, and an early proper-time replay failed its assertion at the selected resolution. The retained versions pass on their stated domains. The first wider smooth-contact transition did not bracket the required root. The later narrower example demonstrates the stated construction. One attempt to run the spectral-jump check was held by the shared resource limit and gives no physical result. The archive guide identifies those attempts and the later usable evidence. The crop-only result leaves disjoint candidate windows under necessary tests. Smooth alternatives remain possible within positive measurement error. Angular observability, nonspherical stability and a shared earlier preparation for the aliases require separate information.
+\end{document}

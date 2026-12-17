@@ -1,0 +1,4 @@
+Total error 2e-12 feasible mass interval [0.17722104464575292 +/- 1e-22] [0.17722104624575294 +/- 1e-22] width [1.600000020000e-9 +/- 1e-26] max residual bound [1.843873799910e-12 +/- 3.74e-25] certified path cells 8
+Total error 1.02e-10 feasible mass interval [0.17722100544575292 +/- 1e-22] [0.17722108544575293 +/- 1e-22] width [8.000000001000e-8 +/- 3e-24] max residual bound [9.157665405850e-11 +/- 2.19e-24] certified path cells 8
+Total error 1.0002e-8 feasible mass interval [0.17721679544575292 +/- 3e-22] [0.17722529544575294 +/- 3e-22] width [8.500000000020e-6 +/- 3e-22] max residual bound [9.804908837554e-9 +/- 2.97e-22] certified path cells 14
+PASS all intermediate masses have physical witnesses in the same receiver boxes.

@@ -1,0 +1,9 @@
+Root collar, positive leg inner, positive leg outer, certified panel counts: 256 257 256
+Simple inner turn [0.013158792432995594067 +/- 2.71e-22]
+R w 1 [-0.99940000000000 +/- 3e-19]
+R w .9 [-0.99925936349699 +/- 6.88e-16]
+R w .8 [-0.99906281629950 +/- 1.09e-15]
+R w .775 [-0.99893597873297 +/- 3.78e-15]
+R w .75 [-0.99878694725557 +/- 4.14e-15]
+Auxiliary A+3D at R=1 for gap .0001: [-0.00209785484239812801 +/- 3.89e-21]
+PASS piecewise causal positive-enthalpy material, five tension-bearing samples, regular contraction and expansion, and a negative-enthalpy auxiliary wrong-gap curve.

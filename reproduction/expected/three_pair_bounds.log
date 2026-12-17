@@ -1,0 +1,7 @@
+Added per-reading error: 0
+Certified lower, upper and full width: [0.1772210277884830 +/- 3.61e-17] [0.1772210479574374 +/- 2.02e-17] [2.016895434e-8 +/- 3.79e-18]
+Added per-reading error: 1e-10
+Certified lower, upper and full width: [0.1772201670341725 +/- 4.71e-17] [0.1772211663137805 +/- 3.48e-17] [9.992796080e-7 +/- 1.23e-17]
+Added per-reading error: 1e-8
+Certified lower, upper and full width: [0.1771280238166648 +/- 3.63e-18] [0.1772342168530615 +/- 1.66e-17] [0.0001061930364 +/- 3.32e-15]
+PASS: measured durations exclude both complete mass tails.

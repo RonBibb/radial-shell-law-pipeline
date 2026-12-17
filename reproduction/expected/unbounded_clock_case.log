@@ -1,0 +1,3 @@
+At n=3/2, excess of upper normalized density above static ceiling: [0.000426239012091572 +/- 3.22e-19]
+Reference density lies 1e-4 below the ceiling everywhere. Slopes strictly causal, pressure positive, both endpoints regular.
+PASS: the time range on this regular cell is genuinely unbounded with identical endpoint densities and pressures.

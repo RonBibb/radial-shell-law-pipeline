@@ -1,0 +1,4 @@
+Added error 0 outer interval .177221043286 .177221046409 width [3.12300000000e-9 +/- 3e-25] strict witness lower bounds [2.1108999e-14 +/- 3.55e-22] [6.3946088e-13 +/- 1.57e-21]
+Added error 1e-10 outer interval .1772209348 .1772210942 width [1.59400000000e-7 +/- 3e-23] strict witness lower bounds [6.2476714e-13 +/- 4.78e-22] [2.5301087e-12 +/- 4.18e-20]
+Added error 1e-8 outer interval .17720392 .17722698 width [2.30600000000e-5 +/- 3e-21] strict witness lower bounds [1.1334231e-10 +/- 3.37e-18] [1.1565374e-9 +/- 4.55e-17]
+PASS both complete tails excluded at every supplied reading-error level.

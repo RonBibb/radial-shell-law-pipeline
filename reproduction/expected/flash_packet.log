@@ -1,0 +1,104 @@
+four-crossing rectangle: 256 closed cells through the limiting faces; 0<u<1 and 0<q<=.05
+lower bounds for phi_u/q, phi_q/u, determinant/(u*q^2), scale minor/q
+[0.24806514479 +/- 2.66e-12] [0.24987679168 +/- 1.35e-12] [0.058220503821 +/- 4.02e-13] [0.24917259155 +/- 4.46e-12]
+PASS global four-crossing identifiability and interior three-crossing ambiguity.
+errors in arrival time and reciprocal frequency 1e-10 1e-12
+packet 0 direction 1 processed boxes 55 retained boxes 10
+radius between [0.9794941237145 +/- 1.18e-14] [0.9805064993037 +/- 1.36e-14]
+exterior mass between [0.2497370135861 +/- 1.13e-14] [0.2502633807971 +/- 3.45e-14]
+M/R^2 from geometry between [0.2601682972157 +/- 3.49e-14] [0.2604481782786 +/- 1.33e-14]
+M/R^2 from spectral coefficients between [0.2603021943941 +/- 1.80e-14] [0.2603142159060 +/- 1.06e-14]
+packet 1 direction -1 processed boxes 53 retained boxes 10
+radius between [0.8393157459746 +/- 3.06e-14] [0.8406855994895 +/- 4.66e-14]
+exterior mass between [0.2495861865960 +/- 1.22e-14] [0.2504147966079 +/- 1.01e-14]
+M/R^2 from geometry between [0.3540094681073 +/- 7.06e-15] [0.3546075313395 +/- 3.92e-14]
+M/R^2 from spectral coefficients between [0.3542975001036 +/- 5.51e-15] [0.3543192800135 +/- 3.45e-14]
+packet 2 direction 1 processed boxes 55 retained boxes 10
+radius between [0.8791767405297 +/- 1.34e-14] [0.8808251386568 +/- 3.16e-14]
+exterior mass between [0.2495250782470 +/- 1.26e-14] [0.2504762253941 +/- 4.68e-14]
+M/R^2 from geometry between [0.3225182248268 +/- 2.26e-14] [0.3231431916399 +/- 4.30e-14]
+M/R^2 from spectral coefficients between [0.3228197237476 +/- 3.42e-14] [0.3228414333426 +/- 4.04e-14]
+packet 3 direction -1 processed boxes 55 retained boxes 10
+radius between [0.9794941237145 +/- 1.18e-14] [0.9805064993037 +/- 1.36e-14]
+exterior mass between [0.2497370135861 +/- 1.13e-14] [0.2502633807971 +/- 3.45e-14]
+M/R^2 from geometry between [0.2601682972157 +/- 3.49e-14] [0.2604481782786 +/- 1.33e-14]
+M/R^2 from spectral coefficients between [0.2603021943941 +/- 1.80e-14] [0.2603142159060 +/- 1.06e-14]
+packet 4 direction 1 processed boxes 53 retained boxes 10
+radius between [0.8393157459746 +/- 3.06e-14] [0.8406855994895 +/- 4.66e-14]
+exterior mass between [0.2495861865960 +/- 1.22e-14] [0.2504147966079 +/- 1.01e-14]
+M/R^2 from geometry between [0.3540094681073 +/- 7.06e-15] [0.3546075313395 +/- 3.92e-14]
+M/R^2 from spectral coefficients between [0.3542975001036 +/- 5.51e-15] [0.3543192800135 +/- 3.45e-14]
+packet 5 direction -1 processed boxes 55 retained boxes 10
+radius between [0.8791767451863 +/- 4.89e-16] [0.8808251433134 +/- 4.45e-14]
+exterior mass between [0.2495250811480 +/- 4.78e-14] [0.2504762283070 +/- 5.32e-15]
+M/R^2 from geometry between [0.3225182248268 +/- 2.26e-14] [0.3231431921056 +/- 4.28e-15]
+M/R^2 from spectral coefficients between [0.3228197237476 +/- 3.42e-14] [0.3228414333426 +/- 4.04e-14]
+opposite-leg acceleration intervals that overlap [(1, 4), (3, 0), (5, 2)]
+opposite-leg centered acceleration intervals that overlap [(1, 4), (3, 0), (5, 2)]
+errors in arrival time and reciprocal frequency 1e-8 1e-10
+packet 0 direction 1 processed boxes 109 retained boxes 20
+radius between [0.9318341712953 +/- 4.98e-14] [1.033658488423 +/- 1.85e-13]
+exterior mass between [0.2256341746453 +/- 4.92e-14] [0.2786732154692 +/- 1.65e-14]
+M/R^2 from geometry between [0.2540288533694 +/- 4.80e-14] [0.2678482980176 +/- 4.56e-14]
+M/R^2 from spectral coefficients between [0.2597144264614 +/- 4.25e-14] [0.2609043042370 +/- 4.45e-14]
+packet 1 direction -1 processed boxes 161 retained boxes 30
+radius between [0.7767629540537 +/- 8.66e-15] [0.9147765236918 +/- 4.18e-14]
+exterior mass between [0.2132291238798 +/- 7.18e-15] [0.2972885808252 +/- 1.03e-14]
+M/R^2 from geometry between [0.3432572035534 +/- 2.20e-14] [0.3659883595254 +/- 2.55e-14]
+M/R^2 from spectral coefficients between [0.3532331990424 +/- 2.12e-14] [0.3553882926095 +/- 4.69e-14]
+packet 2 direction 1 processed boxes 225 retained boxes 60
+radius between [0.8047468441446 +/- 3.15e-15] [0.9709025614802 +/- 3.83e-14]
+exterior mass between [0.2084231802345 +/- 2.27e-14] [0.3052675694542 +/- 4.57e-14]
+M/R^2 from geometry between [0.3119444426243 +/- 3.77e-14] [0.3353208055756 +/- 2.29e-14]
+M/R^2 from spectral coefficients between [0.3217577048433 +/- 7.13e-15] [0.3239075718572 +/- 4.80e-14]
+packet 3 direction -1 processed boxes 109 retained boxes 20
+radius between [0.9318341712953 +/- 4.98e-14] [1.033658488423 +/- 1.85e-13]
+exterior mass between [0.2256341746453 +/- 4.92e-14] [0.2786732154692 +/- 1.65e-14]
+M/R^2 from geometry between [0.2540288533694 +/- 4.80e-14] [0.2678482980176 +/- 4.56e-14]
+M/R^2 from spectral coefficients between [0.2597144264614 +/- 4.25e-14] [0.2609043037714 +/- 1.69e-14]
+packet 4 direction 1 processed boxes 161 retained boxes 30
+radius between [0.7767629540537 +/- 8.66e-15] [0.9147765236918 +/- 4.18e-14]
+exterior mass between [0.2132291238798 +/- 7.18e-15] [0.2972885808252 +/- 1.03e-14]
+M/R^2 from geometry between [0.3432572035534 +/- 2.20e-14] [0.3659883595254 +/- 2.55e-14]
+M/R^2 from spectral coefficients between [0.3532331990424 +/- 2.12e-14] [0.3553882926095 +/- 4.69e-14]
+packet 5 direction -1 processed boxes 225 retained boxes 60
+radius between [0.8047468478699 +/- 1.29e-14] [0.9709025670682 +/- 2.64e-14]
+exterior mass between [0.2084231827363 +/- 1.67e-14] [0.3052675732366 +/- 2.03e-14]
+M/R^2 from geometry between [0.3119444416930 +/- 1.51e-14] [0.3353208055756 +/- 2.29e-14]
+M/R^2 from spectral coefficients between [0.3217577048433 +/- 7.13e-15] [0.3239075718572 +/- 4.80e-14]
+opposite-leg acceleration intervals that overlap [(1, 4), (3, 0), (5, 2)]
+opposite-leg centered acceleration intervals that overlap [(1, 4), (3, 0), (5, 2)]
+errors in arrival time and reciprocal frequency 1e-7 1e-9
+packet 0 direction 1 processed boxes 287 retained boxes 67
+radius between [0.6999999946254 +/- 4.34e-14] [1.100000003846 +/- 4.64e-13]
+exterior mass between [0.1244730681934 +/- 3.36e-14] [0.3231250047971 +/- 2.35e-14]
+M/R^2 from geometry between [0.2368539841692 +/- 1.55e-14] [0.2845728644016 +/- 3.90e-14]
+M/R^2 from spectral coefficients between [0.2545610777901 +/- 2.81e-14] [0.2662466617197 +/- 1.97e-14]
+packet 1 direction -1 processed boxes 305 retained boxes 71
+radius between [0.6999999974299 +/- 4.99e-14] [1.100000004787 +/- 3.99e-13]
+exterior mass between [0.1662260810571 +/- 2.77e-15] [0.4468750054674 +/- 4.05e-14]
+M/R^2 from geometry between [0.3214959230713 +/- 2.48e-14] [0.3929526527386 +/- 1.40e-14]
+M/R^2 from spectral coefficients between [0.3438023783276 +/- 9.41e-15] [0.3648706396527 +/- 3.60e-14]
+packet 2 direction 1 processed boxes 289 retained boxes 68
+radius between [0.6999999927798 +/- 3.99e-14] [1.100000010847 +/- 4.98e-13]
+exterior mass between [0.1530978842483 +/- 4.46e-14] [0.4056250052372 +/- 3.95e-14]
+M/R^2 from geometry between [0.2928058315147 +/- 3.01e-14] [0.3563188899852 +/- 3.21e-14]
+M/R^2 from spectral coefficients between [0.3123682515690 +/- 4.49e-14] [0.3333797177003 +/- 3.21e-14]
+packet 3 direction -1 processed boxes 287 retained boxes 67
+radius between [0.6999999946254 +/- 4.34e-14] [1.100000003846 +/- 4.64e-13]
+exterior mass between [0.1244730681934 +/- 3.36e-14] [0.3231250047971 +/- 2.35e-14]
+M/R^2 from geometry between [0.2368539841692 +/- 1.55e-14] [0.2845728644016 +/- 3.90e-14]
+M/R^2 from spectral coefficients between [0.2545610777901 +/- 2.81e-14] [0.2662466612541 +/- 4.17e-14]
+packet 4 direction 1 processed boxes 305 retained boxes 71
+radius between [0.6999999974299 +/- 4.99e-14] [1.100000004787 +/- 3.99e-13]
+exterior mass between [0.1662260810571 +/- 2.77e-15] [0.4468750054674 +/- 4.05e-14]
+M/R^2 from geometry between [0.3214959230713 +/- 2.48e-14] [0.3929526527386 +/- 1.40e-14]
+M/R^2 from spectral coefficients between [0.3438023783276 +/- 9.41e-15] [0.3648706396527 +/- 3.60e-14]
+packet 5 direction -1 processed boxes 289 retained boxes 68
+radius between [0.6999999927798 +/- 3.99e-14] [1.100000010847 +/- 4.98e-13]
+exterior mass between [0.1530978842483 +/- 4.46e-14] [0.4056250052372 +/- 3.95e-14]
+M/R^2 from geometry between [0.2928058315147 +/- 3.01e-14] [0.3563188899852 +/- 3.21e-14]
+M/R^2 from spectral coefficients between [0.3123682515690 +/- 4.49e-14] [0.3333797177003 +/- 3.21e-14]
+opposite-leg acceleration intervals that overlap [(1, 2), (1, 4), (3, 0), (5, 2), (5, 4)]
+opposite-leg centered acceleration intervals that overlap [(1, 4), (3, 0), (5, 2)]
+PASS unique conditional pair assignment at all three precisions with the centered test; the geometry-only bound leaves five candidate links at the coarsest.

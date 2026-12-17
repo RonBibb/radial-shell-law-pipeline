@@ -1,0 +1,8 @@
+interior-mass change -0.0001 contraction norm upper [0.000272539913 +/- 1.13e-13]
+signed differences in tortoise radius [5.40762474e-7 +/- 4.01e-16] [6.54572643e-7 +/- 6.97e-16] [2.339214122e-6 +/- 5.55e-16]
+interior-mass change 0.0001 contraction norm upper [0.000274994652 +/- 4.53e-14]
+signed differences in tortoise radius [-5.52779026e-7 +/- 5.89e-16] [-6.63275655e-7 +/- 5.37e-16] [-2.346470360e-6 +/- 7.06e-16]
+join-side assignment [0, 3, 6] rank residual upper [7.20013469e-10 +/- 1.45e-20] signed slip slopes [-0.00541 +/- 3.79e-6] [-0.00655 +/- 2.22e-6] [-0.02340 +/- 5.58e-6]
+join-side assignment [1, 4, 6] rank residual upper [6.98614788e-10 +/- 4.15e-19] signed slip slopes [-0.00541 +/- 3.79e-6] [-0.00655 +/- 2.22e-6] [-0.02340 +/- 5.58e-6]
+bounded-slip test, rapidity separation [0.00593829838413 +/- 4.78e-15] time excess [5.88291000147e-5 +/- 2.43e-17]
+PASS two distinct masses at identical ideal readings; monotone speed excluded on the union of the two traversed intervals.

@@ -1,0 +1,8 @@
+Added error 0
+Least lower chord margin: [5.02213357278e-5 +/- 3.94e-17]
+Reversed-order compatibility residual upper bound: [-0.000627137628876 +/- 2.73e-16]
+PASS: one sharp switch must lie between the middle two radii, with a stiff outer flank.
+Added error 1e-8
+Least lower chord margin: [5.01462027823e-5 +/- 1.39e-17]
+Reversed-order compatibility residual upper bound: [-0.000626999343741 +/- 6.07e-17]
+PASS: one sharp switch must lie between the middle two radii, with a stiff outer flank.

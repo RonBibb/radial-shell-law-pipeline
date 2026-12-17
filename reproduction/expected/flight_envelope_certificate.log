@@ -1,0 +1,6 @@
+One-leg coordinate times in launch-radius units, R=.72 to .98
+Sharp lower endpoint [2.92994778090 +/- 4.10e-12]
+Reference orbit [3.3104418735 +/- 3.10e-11]
+Sharp upper endpoint [3.3107297504 +/- 3.28e-11]
+Width/reference [0.11502451456 +/- 6.58e-12]
+PASS: both extremal laws traverse, match the endpoint states, and realize distinct clocks.

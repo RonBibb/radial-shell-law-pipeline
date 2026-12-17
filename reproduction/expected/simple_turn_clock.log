@@ -1,0 +1,7 @@
+True turn radius: [0.7133551492556473 +/- 1.31e-17]
+Shared positive Q_R at the turn: [0.28085840734720 +/- 3.11e-15]
+Sharp earliest, reference and latest half-duration to R=.98:
+[3.4359103187 +/- 7.46e-11]
+[3.87160638806 +/- 3.53e-12]
+[3.87189426495 +/- 4.11e-12]
+PASS: finite simple-turn limits include the actual absolute half-duration.

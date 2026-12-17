@@ -1,0 +1,23 @@
+common M and carrier; retained cells 3454 of 16384
+inward mean speed [0.226417000588 +/- 1.22e-13] [0.226447842084 +/- 9.21e-14] endpoint speeds exceed mean by at least [0.000695585483524 +/- 1.40e-16] [0.00355051222800 +/- 1.01e-16]
+outward mean speed [0.226427179049 +/- 4.08e-13] [0.226437661110 +/- 4.31e-13] endpoint speeds exceed mean by at least [0.000697765922133 +/- 4.24e-16] [0.00355293783853 +/- 3.15e-15]
+PASS an interior speed falls below both actual endpoint speeds on each leg.
+interior-mass change -1.25e-8 contraction norm upper [0.000273247462 +/- 2.47e-13]
+signed differences in tortoise radius [6.7660e-11 +/- 7.33e-16] [8.1890e-11 +/- 5.55e-16] [2.92557e-10 +/- 5.06e-16]
+within time and reciprocal-frequency errors [1.0000e-10 +/- 1e-19] [1.0000e-12 +/- 3e-21] maximum coordinate deviations [7.77718310192e-11 +/- 3.76e-23] [5.15543636412e-14 +/- 2.06e-26]
+interior-mass change 1.25e-8 contraction norm upper [0.000274054659 +/- 2.58e-13]
+signed differences in tortoise radius [-6.7661e-11 +/- 7.84e-16] [-8.1890e-11 +/- 6.92e-16] [-2.92557e-10 +/- 6.20e-16]
+within time and reciprocal-frequency errors [1.0000e-10 +/- 1e-19] [1.0000e-12 +/- 3e-21] maximum coordinate deviations [7.77695623427e-11 +/- 3.29e-23] [5.36963515861e-14 +/- 1.94e-26]
+interior-mass change -1.25e-6 contraction norm upper [0.000273241638 +/- 2.97e-13]
+signed differences in tortoise radius [6.765958e-9 +/- 8.28e-16] [8.188931e-9 +/- 5.48e-16] [2.9255521e-8 +/- 8.48e-16]
+within time and reciprocal-frequency errors [1.0000e-8 +/- 3e-17] [1.0000e-10 +/- 1e-19] maximum coordinate deviations [7.77584907666e-9 +/- 2.28e-22] [5.15537385309e-14 +/- 3.56e-26]
+interior-mass change 1.25e-6 contraction norm upper [0.000274066449 +/- 4.18e-13]
+signed differences in tortoise radius [-6.767833e-9 +/- 4.62e-16] [-8.190289e-9 +/- 8.29e-16] [-2.9256653e-8 +/- 5.10e-16]
+within time and reciprocal-frequency errors [1.0000e-8 +/- 3e-17] [1.0000e-10 +/- 1e-19] maximum coordinate deviations [7.77613981580e-9 +/- 3.81e-21] [5.36975393910e-14 +/- 9.19e-27]
+interior-mass change -1.25e-5 contraction norm upper [0.000273162414 +/- 4.88e-13]
+signed differences in tortoise radius [6.7652251e-8 +/- 8.51e-16] [8.1881589e-8 +/- 6.24e-16] [2.92537718e-7 +/- 4.41e-16]
+within time and reciprocal-frequency errors [1.0000e-7 +/- 1e-16] [1.0000e-9 +/- 3e-18] maximum coordinate deviations [7.77552143912e-8 +/- 3.85e-20] [5.15449905863e-14 +/- 4.35e-26]
+interior-mass change 1.25e-5 contraction norm upper [0.000274169442 +/- 4.92e-13]
+signed differences in tortoise radius [-6.7839812e-8 +/- 7.32e-16] [-8.2017385e-8 +/- 7.83e-16] [-2.92650968e-7 +/- 8.34e-16]
+within time and reciprocal-frequency errors [1.0000e-7 +/- 1e-16] [1.0000e-9 +/- 3e-18] maximum coordinate deviations [7.77845202889e-8 +/- 3.91e-20] [5.37078807104e-14 +/- 1.70e-26]
+PASS the exact radial readings and finite flash packets admit both stated interiors at each budget.

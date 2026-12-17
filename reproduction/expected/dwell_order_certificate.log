@@ -1,0 +1,20 @@
+first two pairs at per-coordinate error 1.0002e-8
+timing speed, inner and outer Doppler speeds [0.2264324 +/- 7.77e-8] [0.2271416 +/- 4.86e-8] [0.2299962 +/- 4.58e-8]
+interior speed below both endpoints by more than 0.000709
+finite-angle reported-packet test, delay ceiling [0.000231543404385 +/- 8.19e-17]
+mean upper, endpoint lower bounds [0.227028130263 +/- 2.78e-13] [0.227130391951 +/- 3.71e-13] [0.229985422441 +/- 3.77e-13]
+interior deficit exceeds 0.0001022 at the specified impact cap and errors
+n at isolated contact [1.487893135314 +/- 1.21e-13] critical interpolation [0.1899096790635 +/- 1.34e-15]
+isolated coefficient, distant and proper [4.654589304378 +/- 1.09e-13] [4.047195645034 +/- 4.44e-13]
+limiting added distant time per halving [3.226315452994 +/- 1.64e-13]
+plateau coefficient, distant and proper [1.906224798066 +/- 2.13e-13] [1.656601823733 +/- 2.69e-13]
+eta=2^(-12) isolated T [45.81994060 +/- 6.31e-9] plateau sqrt(eta)*T [2.3168908066 +/- 6.43e-11]
+eta=2^(-13) isolated T [49.04412370 +/- 5.89e-9] plateau sqrt(eta)*T [2.2135882533 +/- 7.61e-11]
+  added isolated time [3.22418311 +/- 4.86e-9] plateau time ratio [1.351158423 +/- 4.24e-10]
+eta=2^(-24) isolated T [84.53109836 +/- 7.19e-9] plateau sqrt(eta)*T [1.9171287006 +/- 3.58e-11]
+eta=2^(-25) isolated T [87.75741276 +/- 5.06e-9] plateau sqrt(eta)*T [1.91419909238 +/- 9.42e-12]
+  added isolated time [3.2263144 +/- 1.11e-8] plateau time ratio [1.4120524703 +/- 5.37e-11]
+eta=2^(-48) isolated T [161.96266703 +/- 9.20e-9] plateau sqrt(eta)*T [1.90622964820 +/- 8.72e-12]
+eta=2^(-49) isolated T [165.18898249 +/- 8.50e-9] plateau sqrt(eta)*T [1.90622829209 +/- 4.15e-12]
+  added isolated time [3.2263155 +/- 5.77e-8] plateau time ratio [1.4142125563 +/- 1.40e-11]
+PASS both families preserve endpoint states and causal bounds with the stated common shortfall.

@@ -1,7 +1,7 @@
 # Mass bounds and equation-of-state recovery from the light of a bouncing shell
 
-This repository contains the synthetic observations, forward models, inverse calculations and validation records accompanying Ronald Bibb’s radial thin-shell paper. The paper asks what a direct spectral line measured on both legs of a bounce can determine about the enclosed mass and the effective surface equation of state.
+Ronald Bibb’s December 17, 2026 supplement and reproduction materials accompany the article with reserved version DOI **10.5281/zenodo.25247268**. The [December 11 preprint](https://doi.org/10.5281/zenodo.25082239) is the published predecessor.
 
-The [reproduction guide](reproduction/README.md) gives the environment and run profiles. The [claim-to-evidence map](reproduction/CLAIM-MAP.md) locates the calculations, archived outputs and acceptance criteria, including the whole-band mass-bracket certificate. The [SHA-256 manifest](reproduction/SHA256SUMS) covers the scientific files.
+Read the [numerical supplement](supplement/radial-shell-supplement.pdf) for the synthetic observations, assumptions and verification commands. Its attached [reproduction archive](supplement/reproduction.zip) is also available as an [expanded directory](reproduction/). The [replay guide](reproduction/README.md), [claim-to-evidence map](reproduction/CLAIM-MAP.md) and [checksums](reproduction/SHA256SUMS) identify the inputs and outputs for each result.
 
-The version-specific DOI for the revised paper, supplement and numerical package is **10.5281/zenodo.25247268**, reserved for the Zenodo version 2 draft. The [December 11 preprint](https://doi.org/10.5281/zenodo.25082239) carries the original package.
+The [editable supplement](supplement/radial-shell-supplement.tex) and [figure inputs](supplement/figures/) are included. To compile it, run `latexmk -pdf -halt-on-error radial-shell-supplement.tex` from the supplement directory with TeX Live or MacTeX installed.

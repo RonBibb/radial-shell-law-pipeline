@@ -1,0 +1,3 @@
+all masses excluded from 0 through [0.17400000000 +/- 1e-16] accepted slabs 130 least strict clock margin [3.44696461070e-7 +/- 1.02e-19]
+all masses excluded from [0.17800000000 +/- 1e-16] through [0.25001129847 +/- 2.29e-12] accepted slabs 34 least strict clock margin [3.15111222942e-5 +/- 2.07e-17]
+PASS every compatible interior mass lies strictly between .174 and .178 launch radii under the fine flash priors.

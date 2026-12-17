@@ -1,0 +1,13 @@
+maximum packet span < [0.1173893215 +/- 2.66e-11] minimum onset spacing > [0.3266448157 +/- 3.35e-11]
+rival -0.0001 time and reciprocal-frequency errors 1e-10 1e-12 excluded crossings 18 of 18
+rival -0.0001 time and reciprocal-frequency errors 1e-8 1e-10 excluded crossings 12 of 18
+rival -0.0001 time and reciprocal-frequency errors 1e-7 1e-9 excluded crossings 3 of 18
+rival -0.0001 time and reciprocal-frequency errors 1e-6 1e-8 excluded crossings 0 of 18
+rival 0.0001 time and reciprocal-frequency errors 1e-10 1e-12 excluded crossings 18 of 18
+rival 0.0001 time and reciprocal-frequency errors 1e-8 1e-10 excluded crossings 11 of 18
+rival 0.0001 time and reciprocal-frequency errors 1e-7 1e-9 excluded crossings 3 of 18
+rival 0.0001 time and reciprocal-frequency errors 1e-6 1e-8 excluded crossings 0 of 18
+PASS additional line tracks exclude both specified radial rivals at the first three budgets.
+R,leg [0.9100 +/- 1e-9] -1 true g [0.301895906292 +/- 4.90e-13] angular slope [-0.129318165747 +/- 3.34e-13] radial slope [0.0950681811782 +/- 2.15e-14] radial apparent g [3.14901211457 +/- 5.22e-13]
+R,leg [0.9100 +/- 1e-9] 1 true g [0.301895906292 +/- 4.90e-13] angular slope [0.129318165747 +/- 3.34e-13] radial slope [-0.0626368990015 +/- 4.11e-15] radial apparent g [10.0826149918 +/- 1.68e-11]
+PASS isolated flash generator and continuing-emission control.

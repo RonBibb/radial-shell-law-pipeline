@@ -1,0 +1,19 @@
+Tested interior masses: [0.1999, 0.2001]
+Total absolute per-reading error 2e-12
+Exterior M, H: [0.250000000 +/- 2.40e-10] [1.370000000 +/- 5.43e-10]
+Recovered radius and boost: [0.72000000 +/- 2.00e-9] [0.554453747 +/- 3.57e-10]
+Recovered radius and boost: [0.83000000 +/- 2.43e-9] [0.647775047 +/- 3.67e-10]
+Recovered radius and boost: [0.86000000 +/- 2.56e-9] [0.664121569 +/- 5.27e-10]
+Recovered radius and boost: [0.87000000 +/- 2.60e-9] [0.669645474 +/- 7.47e-10]
+Normalized shared-slope excess: [0.00032 +/- 3.81e-6]
+Least lower bound of 8 chord margins: [0.00010860429 +/- 1.88e-12]
+Tested interior masses: [0.1999, 0.2001]
+Total absolute per-reading error 1e-6
+Exterior M, H: [0.250 +/- 1.15e-4] [1.370 +/- 2.57e-4]
+Recovered radius and boost: [0.72 +/- 9.89e-4] [0.554 +/- 5.59e-4]
+Recovered radius and boost: [0.83 +/- 1.21e-3] [0.648 +/- 3.48e-4]
+Recovered radius and boost: [0.86 +/- 1.28e-3] [0.664 +/- 2.47e-4]
+Recovered radius and boost: [0.87 +/- 1.30e-3] [0.670 +/- 4.81e-4]
+Normalized shared-slope excess: [0.0003 +/- 7.25e-5]
+Least lower bound of 8 chord margins: [3.7725546e-5 +/- 4.97e-13]
+PASS: every chord passes, but the shared-slope condition excludes every tested mass.

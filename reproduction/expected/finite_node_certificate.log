@@ -1,0 +1,6 @@
+Reference and tested interior mass: [0.177221045445752909 +/- 4.51e-19] [0.200000000000000000 +/- 1e-23]
+Strict chord inequalities passed: 8/8
+Middle density increment: [0.009136568766033014 +/- 4.73e-19]
+Lower bound from shared slopes: [0.009187717476141327 +/- 2.29e-19]
+Strict excess: [5.114871010831276e-5 +/- 3.87e-21]
+PASS: thermodynamic incompatibility on the sampled band.
