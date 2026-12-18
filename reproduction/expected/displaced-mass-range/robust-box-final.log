@@ -1,0 +1,5 @@
+mass, target radius, intermark margin [0.040000 +/- 1e-11] [1.000e-6 +/- 1e-14] [4.08004e-5 +/- 3.61e-12]
+mass, enclosed return boxes, minimum first-mark margin [0.040000 +/- 1e-11] 160 [0.0439449 +/- 4.05e-8]
+mass, target radius, intermark margin [0.12000 +/- 1e-10] [1.000e-6 +/- 1e-14] [0.000181290 +/- 1.86e-10]
+mass, enclosed return boxes, minimum first-mark margin [0.12000 +/- 1e-10] 259 [2.57765e-5 +/- 4.03e-11]
+PASS full six-coordinate smooth-rival faces

@@ -1,0 +1,5 @@
+M, m_ref, E, B at R=1: [0.250000000000000 +/- 1e-20] [0.177221045445753 +/- 9.15e-17] [0.0955223026612507 +/- 4.45e-17] [0.714144210313995 +/- 3.35e-16]
+outer p/sigma on the entire mass bracket: [0.03202948812372597 +/- 1.24e-18] [0.03234622115292041 +/- 3.11e-18]
+outer strict DEC and positive pressure: True True
+extreme comoving surface-energy difference relative to original at launch: [0.0095191034 +/- 4.41e-11]
+fractional sensitivity of gap to E at reference: [1.06268646177726 +/- 4.70e-16]

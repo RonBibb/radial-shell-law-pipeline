@@ -1,0 +1,20 @@
+pressure/flight band -1 256 seconds 11.276
+pressure/flight band 0 288 seconds 12.642
+pressure/flight band 1 320 seconds 14.034
+pressure/flight band 2 352 seconds 15.399
+pressure/flight band 3 384 seconds 16.781
+pressure/flight band 4 416 seconds 18.152
+pressure/flight band 5 448 seconds 19.52
+pressure/flight band 6 480 seconds 20.883
+pressure/flight band 7 520 seconds 22.734
+pressure/flight band 8 584 seconds 25.662
+pressure/flight band 9 648 seconds 28.554
+pressure/flight band 10 712 seconds 31.464
+pressure/flight band 11 776 seconds 34.366
+pressure/flight band 12 840 seconds 37.272
+pressure/flight band 13 904 seconds 40.128
+pressure/flight band 14 968 seconds 42.983
+pressure/flight band 15 1032 seconds 45.825
+pressure/flight band 16 1096 seconds 48.659
+pressure/flight band 17 1160 seconds 51.455
+PASS positive pressure and DEC on whole orbit and launch extension, physical outer time mixtures

@@ -1,0 +1,32 @@
+--- a/src/displaced_mass_range/range_cauchy.py
++++ b/src/displaced_mass_range/range_cauchy.py
+@@ -129,8 +129,12 @@
+     norm=leb*ctr+rem_j
+     image=leb*res+rem_f+norm*err
+     if verbose:print('center, halfwidth, degree, complex radius, x-Cauchy radius, tube radius, analytic integrand total, Lebesgue, trunc f, trunc J, contraction, image radius:',*(float(v) for v in (c,r,n,R,rx,err,mag,leb,rem_f,rem_j,norm,image)),flush=True)
+-    return norm<1 and image<err
++    if norm<1 and image<err:
++        ACCEPTED.append((norm.upper(),(image/err).upper()))
++        return True
++    return False
+ 
++ACCEPTED=[]
+ GEOM={}
+ if __name__=='__main__':
+     n=int(sys.argv[3]);GEOM[n]=interpolation_geometry(n)
+--- a/src/displaced_mass_range/range_outer_replay.py
++++ b/src/displaced_mass_range/range_outer_replay.py
+@@ -1,6 +1,6 @@
+ """Cover the entire mass-offset segment by closed validated outer-root slabs."""
+ import sys, time
+-from range_cauchy import arb,GEOM,interpolation_geometry,certify
++from range_cauchy import arb,GEOM,interpolation_geometry,certify,ACCEPTED
+ n=14
+ GEOM[n]=interpolation_geometry(n)
+ R,rx,err=map(arb,['.00025','.000002','.0000000004'])
+@@ -19,3 +19,5 @@
+     total+=slab(i,arb(i)/20000,arb(i+1)/20000)
+     if i==lo or (i+1)%10==0 or i+1==hi: print('outer certified',lo,i+1,'of',hi,'subslabs',total,'seconds',round(time.monotonic()-start,2),flush=True)
+ print('PASS outer segment',lo,hi,total,flush=True)
++
++print('maximum contraction and maximum image-to-tube ratio over accepted leaves:',max(q[0] for q in ACCEPTED).str(15),max(q[1] for q in ACCEPTED).str(15),flush=True)

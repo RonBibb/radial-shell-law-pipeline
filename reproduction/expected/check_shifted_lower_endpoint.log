@@ -1,0 +1,5 @@
+m bracket, lower and upper mixed-cell signed time errors: [0.0231091539000 +/- 1e-18] [0.0231091540000 +/- 1e-18] [-3.2000626e-13 +/- 2.68e-22] [2.2989258e-13 +/- 3.64e-21]
+middle material derivative and two outer switch radii: [0.31903685 +/- 3.84e-9] [0.89442855 +/- 4.65e-9] [0.9485475 +/- 3.39e-8]
+outer mixing bracket, left and right time errors, outer p/sigma: [0.8000 +/- 1e-9] [0.8100 +/- 1e-9] [-6e-5 +/- 6.65e-6] [0.00016 +/- 6.19e-6] [0.039 +/- 5.99e-4]
+inner switch and turn, innermost half-duration sign residuals: [0.79536 +/- 5.01e-6] [0.6859 +/- 7.08e-5] [6e-5 +/- 7.44e-6] [-6e-5 +/- 8.20e-6]
+PASS attained soft-chord lower endpoint with complete excursion, positive pressure and dominant energy.

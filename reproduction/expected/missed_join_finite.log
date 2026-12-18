@@ -1,0 +1,5 @@
+outer root radius, Krawczyk image radius, contraction norm: [5.0000e-13 +/- 3e-22] [3.780086e-18 +/- 2.64e-25] [7.452223e-6 +/- 2.93e-13]
+candidate z shift, outer enthalpy shift, stiff-slope reductions: [0.002628411761 +/- 6.61e-13] [0.062447081726 +/- 6.57e-13] [0.157275518762 +/- 8.78e-13] [0.052743708784 +/- 5.39e-13]
+first-mark half-duration sign residuals: [1.55e-5 +/- 4.97e-8] [-1.55e-5 +/- 4.95e-8]
+reference and rival interior mass, mass separation, candidate simple turn: [0.17722104544575291 +/- 1.46e-18] [0.12722104544575291 +/- 1.46e-18] [0.050000000 +/- 1e-14] [0.7008 +/- 3.00e-5]
+PASS matching fixed-radius exact radial observations at R=.85,.89,.98, independent causal limits and ordinary reflected orbit

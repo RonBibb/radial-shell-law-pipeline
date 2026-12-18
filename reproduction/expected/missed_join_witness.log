@@ -1,0 +1,4 @@
+determinant enclosed: [9.639563e-7 +/- 2.93e-14]
+dz, dh, da, db per interior mass decrease: [0.05624 +/- 5.33e-6] [1.3239306 +/- 6.36e-8] [3.3470 +/- 4.21e-5] [1.55834 +/- 9.15e-6]
+Simple turn, dQ/dR and d(time to inner mark)/dw: [0.713615257728000 +/- 4.97e-16] [0.28085232877 +/- 4.74e-12] [-41.31498530 +/- 4.23e-9]
+PASS nonsingular timing match and strictly admissible one-sided material changes

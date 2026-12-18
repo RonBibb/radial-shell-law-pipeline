@@ -1,0 +1,16 @@
+clock low 0 16 1.0
+clock low 1 32 1.99
+clock low 2 48 2.98
+clock low 3 64 3.98
+clock low 4 80 4.96
+clock low 5 96 5.98
+clock low 6 112 6.97
+clock low 7 128 7.96
+clock low 8 144 8.96
+clock low 9 160 9.95
+clock low 10 176 10.94
+clock low 11 192 11.95
+clock low 12 208 12.94
+clock low 13 224 13.93
+clock low 14 240 14.94
+PASS low regular clocks 240

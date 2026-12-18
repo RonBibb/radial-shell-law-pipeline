@@ -1,0 +1,4 @@
+mixed-cell trial mass, measured time, soft chord time minus target: 0 [0.4132176254508407 +/- 1.08e-17] [-0.00012243240474 +/- 3.46e-15]
+mixed-cell trial mass, measured time, soft chord time minus target: .02310910 [0.4132176254508407 +/- 1.08e-17] [-2.9671545236e-10 +/- 1.90e-21]
+mixed-cell trial mass, measured time, soft chord time minus target: .02310920 [0.4132176254508407 +/- 1.08e-17] [2.5318337653e-10 +/- 3.83e-22]
+PASS regular upper chord at m=.02310910 is already too fast; every smaller mass is excluded by the one-sided chord comparison.

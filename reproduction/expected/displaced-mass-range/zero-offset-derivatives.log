@@ -1,0 +1,6 @@
+0 to 1e-8: derivative contraction and tangent correction: [0.2020709715 +/- 2.68e-11] [0.01096982095 +/- 1.75e-12]
+implicit slope-reduction derivatives: [3.3 +/- 0.0581] [1.6 +/- 0.0527]
+1e-8 to 5e-5: lower bounds for the two actual slope reductions: [3.30679084947e-8 +/- 2.01e-20] [1.51778391736e-8 +/- 3.66e-20]
+PASS positive reductions throughout the open first slab; both zero at eta=0
+all 1,000 slabs: outer switch and maximum reductions: [0.88 +/- 2.63e-3] [0.157275522 +/- 2.01e-10] [0.0527437206 +/- 4.42e-11]
+PASS 0≤dp/dσ≤1 for the actual outer solutions on all slabs

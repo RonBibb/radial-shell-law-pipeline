@@ -1,0 +1,7 @@
+outer root radius, Krawczyk image radius, contraction norm: [5.0000e-13 +/- 3e-22] [3.780086e-18 +/- 2.64e-25] [7.452223e-6 +/- 2.93e-13]
+candidate z shift, outer enthalpy shift, stiff-slope reductions: [0.002628411761 +/- 6.61e-13] [0.062447081726 +/- 6.57e-13] [0.157275518762 +/- 8.78e-13] [0.052743708784 +/- 5.39e-13]
+generating U-in, F-in, U-out, F-out at R/b=.86: [-3.37105136319367 +/- 2.30e-15] [0.70473392694226529 +/- 4.54e-18] [1.97955543016571 +/- 3.83e-15] [1.1148591542575301 +/- 3.01e-17]
+rival U-in, F-in, U-out, F-out at R/b=.86: [-3.3710136451 +/- 7.19e-11] [0.7046407024 +/- 4.97e-11] [1.9795177120 +/- 6.49e-11] [1.1150066511 +/- 5.10e-11]
+rival minus generating, normalized U-in, F-in, U-out, F-out: [3.77181e-5 +/- 6.56e-11] [-9.32246e-5 +/- 5.97e-11] [-3.77181e-5 +/- 6.56e-11] [0.0001474968 +/- 4.31e-11]
+largest coordinate index (U-in=0,F-in=1,U-out=2,F-out=3): 3
+first common sup-norm radius for boxes centered on these two predictions: [7.37484e-5 +/- 2.16e-11]

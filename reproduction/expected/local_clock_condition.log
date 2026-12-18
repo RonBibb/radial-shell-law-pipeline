@@ -1,0 +1,8 @@
+order, cell, central chord root, dF/dgap, raw mass bound gradient 1-norm: 32 0 0.1772210454436716714 -0.01145828759555685334 1033.644151341683631
+order, cell, central chord root, dF/dgap, raw mass bound gradient 1-norm: 32 1 0.1772210454525047911 -0.1999272023820144963 459.9097226989984395
+order, cell, central chord root, dF/dgap, raw mass bound gradient 1-norm: 48 0 0.1772210454436716714 -0.01145828759555685334 1033.644151341683631
+order, cell, central chord root, dF/dgap, raw mass bound gradient 1-norm: 48 1 0.1772210454525047911 -0.1999272023820144963 459.9097226989984395
+sum of two box sensitivity coefficients: 1493.5538740406820708
+epsilon and linearized outer width about rounded record: 2.0e-12 2.9959408677399168e-9
+epsilon and linearized outer width about rounded record: 1.02e-10 1.52351328271808124e-7
+epsilon and linearized outer width about rounded record: 1.0002e-8 0.0000149385346812745606

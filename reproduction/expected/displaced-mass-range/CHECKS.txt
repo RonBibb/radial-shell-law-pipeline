@@ -1,0 +1,12 @@
+PASS regular upper chord at m=.02310910 is already too fast; every smaller mass is excluded by the one-sided chord comparison.
+PASS attained soft-chord lower endpoint with complete excursion, positive pressure and dominant energy.
+PASS strictly separated outgoing frequencies at the fourth mark.
+PASS outer segment 0 1000 1000
+PASS 0≤dp/dσ≤1 for the actual outer solutions on all slabs
+PASS inner segment 0 12500 12500
+PASS low regular clocks 240
+PASS high regular clocks 850
+PASS sharp inner coverage -1 18 39981
+PASS positive pressure and DEC on whole orbit and launch extension, physical outer time mixtures
+PASS full six-coordinate smooth-rival faces
+PASS full interval and smooth-fit calculations

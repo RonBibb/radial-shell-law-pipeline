@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/RonBibb/radial-shell-law-pipeline"
 preferred-citation:
   type: unpublished
-  title: "Mass bounds and equation-of-state recovery from the light of a bouncing shell"
+  title: "Identifiability of the interior mass of a bouncing thin shell from its emitted light"
   authors:
     - family-names: Bibb
       given-names: Ronald

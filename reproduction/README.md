@@ -2,7 +2,7 @@
 
 This package contains synthetic receiver data, forward generators, inverses, and independent checks for an ordinary spherical shell separating two Schwarzschild regions. It includes the data needed to compare the numerical values reported in the article. All quantities use G=c=1. The reference launch radius is one. Surface densities and pressures in the accompanying machine files are multiplied by 4π.
 
-**Edition of 17 December 2026.** Cite R. Bibb, *Reproducing the radial shell inverses*, numerical data and code accompanying *Mass bounds and equation-of-state recovery from the light of a bouncing shell* and its numerical supplement (same edition). The [claim-to-evidence map](CLAIM-MAP.md) connects each scientific claim to its inputs, command profile, named steps, pass criteria and numerical transcript.
+**Edition of 18 December 2026.** Cite R. Bibb, *Reproducing the radial shell inverses*, numerical data and code accompanying *Identifiability of the interior mass of a bouncing thin shell from its emitted light* and its numerical supplement (same edition). The [claim-to-evidence map](CLAIM-MAP.md) connects each scientific claim to its inputs, command profile, named steps, pass criteria and numerical transcript.
 
 ## What to run
 
@@ -32,7 +32,7 @@ The five-pair and six-pair optical JSON files contain the two observation tuples
 
 The `data/` directory provides the archived records and compact inference results used in the paper. The numerical runner regenerates its inputs from the forward models. The `expected/` directory contains the 94 original transcripts, their run manifest and the saved standalone results. Some generator, inverse and scoring modules import the same physical formula library. Inverse programs consume only their declared measurement files and use only model parameters specified for their stated measurements and prior information. The five-pair initial-value replay independently evolves the conservation equations and optical clock from launch; the forward generator integrates along radius. The variable-emitter score independently evolves along proper time. All known-mass, known-radius and unknown-source cases are explicitly distinguished.
 
-The limiting five-pair model has continuous pressure and a one-sided change in its derivative. Six separated pairs allow an unobserved switch. Actual finite-precision bounds admit smooth alternatives and do not establish a literal phase transition. All observations in this package are mathematical or synthetic. The prepared first-passage clock uses an exactly tuned luminal source. Its bound on integrated softness is plotted in supplementary Figure 2. The separate fixed-endpoint slowdown profiles are shown in supplementary Figure 1.
+The limiting five-pair model has continuous pressure and a one-sided change in its derivative. Six separated pairs allow an unobserved switch. Actual finite-precision bounds admit smooth alternatives and do not establish a literal phase transition. All observations in this package are mathematical or synthetic. The prepared first-passage clock uses an exactly tuned luminal source. Its bound on integrated softness is plotted in supplementary Figure 3. The separate fixed-endpoint slowdown profiles are shown in supplementary Figure 2.
 
 An additional standalone demonstration, `python src/smooth_contacts.py`, constructs an analytic effective law whose sound-speed squared attains zero and one only at two isolated states. It integrates the same launch preparation at two tolerances and checks opposing wrong-mass violations on a true bounce. This check relates to complete continuous paired data, not the finite chord theorem. The primary result is analytic. The illustrative integration uses floating-point SciPy. It has a separate execution receipt alongside the full-profile manifest.
 
@@ -111,3 +111,45 @@ Run `python src/flash_packet.py data/flash-packets.json`. The [finite-data inver
 Run `python src/unregistered_tracks.py data/flash-packets.json data/flash-small-rivals.json`. From the [six receiver packets](data/flash-packets.json), the [verifier](src/unregistered_tracks.py) uses one shared unknown exterior mass and carrier to bound the motion on contraction and expansion separately. At the finest error budget an intermediate speed is more than 0.000695 of the speed of light below both measured endpoints on each leg, without a cross-leg radius equality. The verifier then uses the six [candidate radial states](data/flash-small-rivals.json) as starting proposals for directed root and angular-delay tests. Each of the three budgets admits two actual shells agreeing on all twelve ideal radial readings and fitting every coordinate of the six finite packets. Their interior-mass separations give lower bounds, respectively 2.5×10⁻⁸, 2.5×10⁻⁶ and 2.5×10⁻⁵ launch radii. See the [numerical receipt](expected/unregistered_tracks.log) and supplement §2.14.
 
 The [same-leg mass bound](src/unregistered_mass_bound.py) runs with `python src/unregistered_mass_bound.py data/flash-packets.json`. At the finest declared errors it uses the common exterior and carrier allowed by all six flashes. The three outward marks supply two successive flight-time differences. The all-law density chord bounds exclude both complete interior-mass tails without imposing equality between any inward and outward emission radius. The [outward flight receipt](expected/unregistered_mass_bound.log) encloses every compatible interior mass between 0.174 and 0.178 launch radii. The exact bounds and the full feasible set within this envelope remain undetermined.
+
+### Complete-record mass ambiguity and finite timing stability
+
+The article proves the two-contact criterion and the relative open-density corollary from the continuous junction and material equations. The previously supplied complete-motion mass certificate gives the finite-interval example. From this directory the two additional commands are
+
+    python src/check_surface_energy.py
+    python src/local_clock_condition.py data/three-pair-optical.json
+
+The first checks the surface dominant-energy condition at launch over the previously certified full mass range. The second computes the local response of each of the two matched clock cuts to the twelve rounded readings. It uses high-precision point arithmetic, while the separate sharp-mass certificate supplies the rigorous attainable intervals.
+
+### An exact ambiguity when one observation moves
+
+For the same saturated source, the exact triple (0.85, 0.88, 0.98) in launch-radius units meets Theorem 6. Moving only the middle emission to 0.89 permits two actual masses 0.05 launch radii apart. All three pair memberships remain exact. The scripts construct the generating fixture, target equations and proposed root centers. Run the following commands from this directory.
+
+    python src/missed_join_finite.py
+    python src/missed_join_pressure.py
+    python src/missed_join_forward.py
+
+The first command checks the four-variable interval inclusion, brackets the remaining flight to a simple turn, and verifies the admissible continuation. It imports the constitutive and optical functions in [missed_join_witness.py](src/missed_join_witness.py). The pressure check verifies the two launch energy conditions from the enclosed outer enthalpies. The independent high-precision forward reconstruction uses mpmath and compares the twelve observables directly. The exact conclusion comes from the interval tests. [Existence receipt](expected/missed_join_finite.log) · [Launch conditions](expected/missed_join_pressure.log) · [Independent forward calculation](expected/missed_join_forward.log)
+
+An earlier qualitative robustness check used strict root-box signs at 0.05 and 0.001 mass offsets. The small-offset verifier supplies the second box. The basic fourth-mark check gives the fourth pair of the generating and 0.05-offset shells. The sharp endpoint construction below instead computes the heaviest and lightest masses and compares their fourth pair.
+
+    python src/missed_join_small.py
+    python src/check_fourth_mark.py
+
+[Small-offset root](expected/missed_join_small.log) · [Intermediate rival's fourth-mark predictions](expected/check_fourth_mark.log)
+
+### Sharp mass result for the exact displaced design
+
+Run the following commands from the root of this extracted archive after installing the pinned requirements. All programs use the delivered inputs, run locally and require no network services.
+
+    python verify_displaced_mass.py
+    python verify_displaced_mass.py --smooth
+    python verify_displaced_mass.py --full
+
+The first command checks the excluded lower tail, the attained lower endpoint and the separate fourth observation at the two endpoint masses in seconds. The second adds the finite box of calibrated targets with two smooth admissible fits, at fixed masses 0.04 and 0.12. The full option also checks every intervening mass in the original nominal three-pair record. It processes the closed mass slabs serially, reporting occasional progress; allow roughly one to two hours on a current single CPU core. The original 94-stage optical and material suite remains available separately with the established runner.
+
+The [mixed-cell chord check](src/check_shifted_soft_cut.py) excludes masses below its matched clock root. The [sharp endpoint](src/check_shifted_lower_endpoint.py) verifies the two clock mixtures, the simple turn and the continuation to launch. The [fourth-pair test](src/check_endpoint_fourth.py) gives the new normalized coordinates for both endpoint shells and their box-touching radius. Article Corollary 7 supplies all-mass exact identification with this fourth pair. [Chord exclusion](expected/check_shifted_soft_cut.log) · [Attained lower endpoint](expected/check_shifted_lower_endpoint.log) · [Fourth pair](expected/check_endpoint_fourth.log)
+
+The [full verifier](verify_displaced_mass.py) runs the near-generating mass continuation, the two intermark flight covers, the inner returns and the pressure checks on complete closed intervals. The tabulated slopes, switch proposals and polynomial coefficients are proposed bounding aids. The interval tests establish admissibility and matching over the whole covered domain. The [smooth-fit verifier](src/displaced_mass_range/robust_box_centered.py) treats the three boosts and three half-durations as independent calibrated targets at fixed radii, exterior, carrier and epoch, then checks the strict face signs used in the smooth-law existence proof in supplement §2.4. [Smooth-fit receipt](expected/robust_box.log)
+
+The [terminal checks](expected/displaced-mass-range/CHECKS.txt) give the expected PASS lines in execution order. The same folder preserves the original detailed transcripts, including run-specific elapsed times. The full command hides those timings. Its progress percentages refer to the current set of closed slabs.
