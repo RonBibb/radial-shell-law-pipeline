@@ -1,0 +1,10 @@
+static redshift at saddle, retarded hyperbolic rate, finite delay shift, remote J prefactor [0.418876525641 +/- 4.89e-13] [0.652205323802 +/- 5.05e-14] [0.097615872199 +/- 7.59e-13] [0.882247234389 +/- 5.51e-13]
+j, material time, two-pulse receiver interval, finite excess over scaled material time .1 [3.387160 +/- 2.02e-7] [8.13188 +/- 9.52e-6] [0.04558 +/- 7.02e-6]
+j, material time, two-pulse receiver interval, finite excess over scaled material time .01 [5.852810 +/- 4.90e-7] [14.02253 +/- 5.75e-6] [0.04989 +/- 7.34e-6]
+j, material time, two-pulse receiver interval, finite excess over scaled material time 1e-4 [11.632035 +/- 2.11e-7] [27.86541 +/- 8.08e-6] [0.09580 +/- 8.50e-6]
+j, material time, two-pulse receiver interval, finite excess over scaled material time 1e-8 [23.459419 +/- 4.30e-7] [56.10319 +/- 9.25e-6] [0.0976 +/- 2.07e-5]
+receiver wait, sharp j bracket 10 [0.04486789662179 +/- 9.45e-16] [0.04486877243668 +/- 3.33e-15]
+receiver wait, sharp j bracket 20 [0.001320876104193 +/- 5.00e-16] [0.001320901887505 +/- 1.81e-16]
+receiver wait, sharp j bracket 30 [4.980780016891e-5 +/- 4.17e-18] [4.980877241001e-5 +/- 3.69e-18]
+receiver wait, sharp j bracket 40 [1.908203418586e-6 +/- 1.10e-19] [1.908240666442e-6 +/- 3.22e-19]
+PASS remote two-pulse arrival: independent null-frequency replay and redshifted coefficient
